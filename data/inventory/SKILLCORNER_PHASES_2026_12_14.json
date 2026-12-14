@@ -335,7 +335,333 @@
       "meanStartWidth": 45.69136792452826,
       "meanStartLength": 53.835023584905635,
       "shapeN": 424
+    },
+    {
+      "id": 1996435,
+      "path": "data/matches/1996435/1996435_phases_of_play.csv",
+      "sha": "4c616f64b0ddf8f8d759a3f70dce22745c033600",
+      "rows": 442,
+      "valid": 442,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 154,
+        "build_up": 81,
+        "direct": 21,
+        "chaotic": 72,
+        "finish": 85,
+        "set_play": 19,
+        "transition": 7,
+        "quick_break": 3
+      },
+      "phaseSeconds": {
+        "create": 1102.8000000000002,
+        "build_up": 697.8000000000003,
+        "direct": 68.9,
+        "chaotic": 258.20000000000005,
+        "finish": 823.5,
+        "set_play": 154.80000000000004,
+        "transition": 84.30000000000001,
+        "quick_break": 28.1
+      },
+      "meanStartWidth": 43.14484705882355,
+      "meanStartLength": 53.788188235294115,
+      "shapeN": 425
+    },
+    {
+      "id": 1996436,
+      "path": "data/matches/1996436/1996436_phases_of_play.csv",
+      "sha": "1e4533bcffac6d8407f1e17a3e89a73a1756da2a",
+      "rows": 383,
+      "valid": 383,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 113,
+        "finish": 76,
+        "chaotic": 90,
+        "set_play": 28,
+        "build_up": 36,
+        "direct": 28,
+        "transition": 9,
+        "quick_break": 3
+      },
+      "phaseSeconds": {
+        "create": 1107.2,
+        "finish": 591.3,
+        "chaotic": 304.4,
+        "set_play": 216.39999999999995,
+        "build_up": 256.40000000000003,
+        "direct": 112.10000000000001,
+        "transition": 101.5,
+        "quick_break": 16.6
+      },
+      "meanStartWidth": 40.25489304812836,
+      "meanStartLength": 55.06561497326201,
+      "shapeN": 374
+    },
+    {
+      "id": 1986691,
+      "path": "data/matches/1986691/1986691_phases_of_play.csv",
+      "sha": "ce1b2c410fd4130f0f385520e5c5c6f908a4a933",
+      "rows": 420,
+      "valid": 420,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 138,
+        "chaotic": 79,
+        "set_play": 26,
+        "finish": 78,
+        "build_up": 61,
+        "transition": 10,
+        "direct": 20,
+        "quick_break": 8
+      },
+      "phaseSeconds": {
+        "create": 1191.3,
+        "chaotic": 273.3999999999999,
+        "set_play": 163.3,
+        "finish": 672,
+        "build_up": 578.3000000000002,
+        "transition": 141.10000000000002,
+        "direct": 78.7,
+        "quick_break": 66
+      },
+      "meanStartWidth": 41.48067499999999,
+      "meanStartLength": 53.48175000000002,
+      "shapeN": 400
+    },
+    {
+      "id": 1959846,
+      "path": "data/matches/1959846/1959846_phases_of_play.csv",
+      "sha": "9ba4d7dff66a1b73ae9fbc39a899c678e308f5e9",
+      "rows": 468,
+      "valid": 468,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 145,
+        "build_up": 69,
+        "chaotic": 95,
+        "direct": 26,
+        "finish": 96,
+        "quick_break": 6,
+        "set_play": 17,
+        "transition": 14
+      },
+      "phaseSeconds": {
+        "create": 1052.8000000000002,
+        "build_up": 528.9000000000001,
+        "chaotic": 272.2000000000001,
+        "direct": 64.80000000000001,
+        "finish": 772.0999999999998,
+        "quick_break": 59.800000000000004,
+        "set_play": 52.7,
+        "transition": 177.4
+      },
+      "meanStartWidth": 44.51241150442475,
+      "meanStartLength": 52.94988938053091,
+      "shapeN": 452
+    },
+    {
+      "id": 1953632,
+      "path": "data/matches/1953632/1953632_phases_of_play.csv",
+      "sha": "bd5c07b7010bc00c73cedcef497aaaadf12a6455",
+      "rows": 418,
+      "valid": 418,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 150,
+        "chaotic": 63,
+        "build_up": 69,
+        "finish": 63,
+        "set_play": 20,
+        "transition": 8,
+        "direct": 40,
+        "quick_break": 5
+      },
+      "phaseSeconds": {
+        "create": 1710.0999999999992,
+        "chaotic": 200.50000000000003,
+        "build_up": 547.5000000000001,
+        "finish": 458.59999999999997,
+        "set_play": 115.39999999999999,
+        "transition": 85.5,
+        "direct": 127.5,
+        "quick_break": 35.7
+      },
+      "meanStartWidth": 45.67007575757574,
+      "meanStartLength": 53.2240909090909,
+      "shapeN": 396
+    },
+    {
+      "id": 1927964,
+      "path": "data/matches/1927964/1927964_phases_of_play.csv",
+      "sha": "d1960e21564d61372824bf8a844c68b391e35abb",
+      "rows": 426,
+      "valid": 426,
+      "invalid": 0,
+      "phaseCounts": {
+        "chaotic": 54,
+        "direct": 19,
+        "build_up": 65,
+        "create": 169,
+        "finish": 93,
+        "transition": 9,
+        "set_play": 11,
+        "quick_break": 6
+      },
+      "phaseSeconds": {
+        "chaotic": 191.1,
+        "direct": 60.300000000000004,
+        "build_up": 670.3,
+        "create": 1795.5999999999995,
+        "finish": 775.8000000000002,
+        "transition": 112.89999999999999,
+        "set_play": 49.1,
+        "quick_break": 61.900000000000006
+      },
+      "meanStartWidth": 46.09375921375921,
+      "meanStartLength": 53.513464373464366,
+      "shapeN": 407
+    },
+    {
+      "id": 1925299,
+      "path": "data/matches/1925299/1925299_phases_of_play.csv",
+      "sha": "20c06b378f9a7181ab0e02de7c4a37779316386a",
+      "rows": 483,
+      "valid": 483,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 160,
+        "direct": 42,
+        "chaotic": 96,
+        "transition": 2,
+        "finish": 95,
+        "set_play": 13,
+        "build_up": 66,
+        "quick_break": 9
+      },
+      "phaseSeconds": {
+        "create": 1343.6000000000008,
+        "direct": 136.00000000000003,
+        "chaotic": 329.00000000000006,
+        "transition": 26.5,
+        "finish": 995.1000000000001,
+        "set_play": 80.19999999999999,
+        "build_up": 565.1,
+        "quick_break": 97.2
+      },
+      "meanStartWidth": 40.39200431034485,
+      "meanStartLength": 54.152198275862105,
+      "shapeN": 464
+    },
+    {
+      "id": 1899585,
+      "path": "data/matches/1899585/1899585_phases_of_play.csv",
+      "sha": "c8df923b064575d49179301f93cedf8727106951",
+      "rows": 438,
+      "valid": 438,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 144,
+        "build_up": 51,
+        "set_play": 16,
+        "finish": 82,
+        "chaotic": 94,
+        "direct": 36,
+        "transition": 9,
+        "quick_break": 6
+      },
+      "phaseSeconds": {
+        "create": 1067.2999999999997,
+        "build_up": 459.99999999999994,
+        "set_play": 131.3,
+        "finish": 737.9999999999998,
+        "chaotic": 275.1000000000001,
+        "direct": 146.5,
+        "transition": 98.69999999999999,
+        "quick_break": 52.099999999999994
+      },
+      "meanStartWidth": 41.67711864406774,
+      "meanStartLength": 54.53295399515737,
+      "shapeN": 413
+    },
+    {
+      "id": 1886347,
+      "path": "data/matches/1886347/1886347_phases_of_play.csv",
+      "sha": "2a37e6981af6f9b6e1f1878969927cd4234a549d",
+      "rows": 449,
+      "valid": 449,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 156,
+        "direct": 25,
+        "build_up": 66,
+        "chaotic": 82,
+        "finish": 94,
+        "set_play": 21,
+        "transition": 1,
+        "quick_break": 4
+      },
+      "phaseSeconds": {
+        "create": 1329.8000000000002,
+        "direct": 87.19999999999997,
+        "build_up": 549.7,
+        "chaotic": 278.99999999999994,
+        "finish": 669.5000000000003,
+        "set_play": 206.1,
+        "transition": 13.8,
+        "quick_break": 67.2
+      },
+      "meanStartWidth": 42.72227586206895,
+      "meanStartLength": 53.4252183908046,
+      "shapeN": 435
+    },
+    {
+      "id": 1874553,
+      "path": "data/matches/1874553/1874553_phases_of_play.csv",
+      "sha": "a566fbbaf11cf47838cdf36e6d7fe17904b85f59",
+      "rows": 423,
+      "valid": 423,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 140,
+        "finish": 82,
+        "chaotic": 87,
+        "build_up": 55,
+        "direct": 32,
+        "quick_break": 5,
+        "transition": 7,
+        "set_play": 15
+      },
+      "phaseSeconds": {
+        "create": 1354.9999999999998,
+        "finish": 804.9999999999999,
+        "chaotic": 308.50000000000006,
+        "build_up": 455.49999999999994,
+        "direct": 100.1,
+        "quick_break": 45,
+        "transition": 84.6,
+        "set_play": 122.8
+      },
+      "meanStartWidth": 44.17800000000002,
+      "meanStartLength": 53.321185185185186,
+      "shapeN": 405
     }
   ],
-  "notes": "Aggregates only, not raw files. Phase labels provider-defined; simple CSV parser rejects nonmatching rows. Width/length are phase-start unweighted means, not time-weighted. No trajectory files obtained."
+  "notes": "Aggregates only, not raw files. Phase labels provider-defined; simple CSV parser rejects nonmatching rows. Width/length are phase-start unweighted means, not time-weighted. No trajectory files obtained.",
+  "summary": {
+    "n": 20,
+    "rows": 8834,
+    "invalid": 0,
+    "errors": [],
+    "phaseCounts": {
+      "create": 2880,
+      "direct": 677,
+      "chaotic": 1802,
+      "finish": 1623,
+      "set_play": 360,
+      "build_up": 1196,
+      "transition": 185,
+      "quick_break": 111
+    }
+  }
 }
