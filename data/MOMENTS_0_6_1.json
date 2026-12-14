@@ -1,0 +1,179 @@
+{
+  "version": "0.6.1",
+  "target": {
+    "goals": 3.137704918032787,
+    "shots": 25.79672131147541,
+    "teamDistance": 117.03921568627452,
+    "passRate": 0.8265,
+    "WB": 10.389,
+    "CB": 9.755,
+    "CM": 11.445,
+    "WM": 10.807,
+    "ST": 10.319,
+    "highSeconds": 302,
+    "fouls": 21.41639344262295,
+    "goalsSD": 1.825337510621182,
+    "goalsQ25": 2,
+    "goalsQ50": 3,
+    "goalsQ75": 4,
+    "shotsSD": 5.92892236394967,
+    "shotsQ25": 22,
+    "shotsQ50": 25,
+    "shotsQ75": 29,
+    "foulsSD": 5.095841452350926,
+    "foulsQ25": 18,
+    "foulsQ50": 21,
+    "foulsQ75": 25,
+    "goals_shotsCorr": 0.28070123013483733,
+    "goals_foulsCorr": -0.07102175363526783,
+    "shots_foulsCorr": -0.18439485504497724,
+    "penalties": 0.27124183006535946,
+    "crosses": 18.833333333333332
+  },
+  "weights": {
+    "goals": 0.07019999999999998,
+    "shots": 0.10529999999999998,
+    "teamDistance": 0.07604999999999999,
+    "passRate": 0.07019999999999998,
+    "WB": 0.019889999999999998,
+    "CB": 0.019889999999999998,
+    "CM": 0.019889999999999998,
+    "WM": 0.019889999999999998,
+    "ST": 0.019889999999999998,
+    "highSeconds": 0.16380000000000003,
+    "fouls": 0.06499999999999999,
+    "goalsSD": 0.034999999999999996,
+    "goalsQ25": 0.009999999999999998,
+    "goalsQ50": 0.009999999999999998,
+    "goalsQ75": 0.009999999999999998,
+    "shotsSD": 0.034999999999999996,
+    "shotsQ25": 0.009999999999999998,
+    "shotsQ50": 0.009999999999999998,
+    "shotsQ75": 0.009999999999999998,
+    "foulsSD": 0.034999999999999996,
+    "foulsQ25": 0.009999999999999998,
+    "foulsQ50": 0.009999999999999998,
+    "foulsQ75": 0.009999999999999998,
+    "goals_shotsCorr": 0.014999999999999996,
+    "goals_foulsCorr": 0.014999999999999996,
+    "shots_foulsCorr": 0.014999999999999996,
+    "penalties": 0.07499999999999998,
+    "crosses": 0.034999999999999996
+  },
+  "scales": {
+    "goals": 3.137704918032787,
+    "shots": 25.79672131147541,
+    "teamDistance": 117.03921568627452,
+    "passRate": 1,
+    "WB": 10.389,
+    "CB": 9.755,
+    "CM": 11.445,
+    "WM": 10.807,
+    "ST": 10.319,
+    "highSeconds": 302,
+    "fouls": 21.41639344262295,
+    "goalsSD": 1.825337510621182,
+    "goalsQ25": 2,
+    "goalsQ50": 3,
+    "goalsQ75": 4,
+    "shotsSD": 5.92892236394967,
+    "shotsQ25": 22,
+    "shotsQ50": 25,
+    "shotsQ75": 29,
+    "foulsSD": 5.095841452350926,
+    "foulsQ25": 18,
+    "foulsQ50": 21,
+    "foulsQ75": 25,
+    "goals_shotsCorr": 1,
+    "goals_foulsCorr": 1,
+    "shots_foulsCorr": 1,
+    "penalties": 1,
+    "crosses": 18.833333333333332
+  },
+  "roles": {
+    "WB": [
+      2,
+      5
+    ],
+    "CB": [
+      3,
+      4
+    ],
+    "CM": [
+      6,
+      7,
+      8
+    ],
+    "WM": [
+      9,
+      11
+    ],
+    "ST": [
+      10
+    ]
+  },
+  "sources": {
+    "match2024": "https://github.com/datasets/football-datasets/blob/main/datasets/bundesliga/season-2425.csv",
+    "match2023": "https://github.com/datasets/football-datasets/blob/main/datasets/bundesliga/season-2324.csv",
+    "original": "https://football-data.co.uk/germanym.php",
+    "other": "docs/VALIDATION_0_6.json; docs/CALIBRATION_0_3_2.json"
+  },
+  "sourceBlobs": {
+    "season2425": "af42583fff85b5e45cebebe0496eee4404f1bff2",
+    "season2324": "21f003db6ca2ceb9863b2d670344e0d87f56ef4f"
+  },
+  "realMatches": 305,
+  "excluded2024": [
+    {
+      "date": "2024-12-14",
+      "home": "Union Berlin",
+      "away": "Bochum",
+      "absent": [
+        "HS",
+        "AS",
+        "HF",
+        "AF"
+      ]
+    }
+  ],
+  "referenceSeason2023": {
+    "goals": 3.218954248366013,
+    "goalsSD": 1.717204432578214,
+    "goalsQ25": 2,
+    "goalsQ50": 3,
+    "goalsQ75": 4,
+    "shots": 27.179738562091504,
+    "shotsSD": 6.109864085831739,
+    "shotsQ25": 23,
+    "shotsQ50": 27,
+    "shotsQ75": 31,
+    "fouls": 22.415032679738562,
+    "foulsSD": 5.546090553152612,
+    "foulsQ25": 18,
+    "foulsQ50": 22,
+    "foulsQ75": 26,
+    "goals_shotsCorr": 0.22269233011022632,
+    "goals_foulsCorr": -0.09120871559756591,
+    "shots_foulsCorr": -0.07144580785179785
+  },
+  "referenceSeason2023N": 306,
+  "excluded2023": [],
+  "definition": "Complete cases across goals/shots/fouls. Population SD; linear quantile interpolation; Pearson correlation. Match CSV means replace official means for goals/shots/fouls to use coherent distributions. Penalty and cross means from prior official source. Cross restart definition differs; role/playing-time and open-play pass-rate mismatches remain. Weights chosen provisionally, normalized to sum one, not estimated covariance matrix; moments correlated. Penalty scale 1 event to avoid rare-event dominance. 2023/24 is a cross-season benchmark, not tactical external validation.",
+  "trainSeeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006
+  ],
+  "validationSeeds": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006
+  ],
+  "note": "No raw player tracking acquired; individual moments inherited. Fixed synthetic teams."
+}
