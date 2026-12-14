@@ -1,0 +1,341 @@
+{
+  "source": "SkillCorner Open Data",
+  "url": "https://github.com/SkillCorner/opendata",
+  "manifestSha": "be9f7fd6906cca93b0d04c79692c016a08a34d98",
+  "matchCount": 20,
+  "matchIds": [
+    2017461,
+    2016236,
+    2015213,
+    2013725,
+    2011166,
+    2010085,
+    2007721,
+    2007448,
+    2006363,
+    2006229,
+    1996435,
+    1996436,
+    1986691,
+    1959846,
+    1953632,
+    1927964,
+    1925299,
+    1899585,
+    1886347,
+    1874553
+  ],
+  "phaseFiles": [
+    {
+      "id": 2017461,
+      "path": "data/matches/2017461/2017461_phases_of_play.csv",
+      "sha": "83fbec6d78c9acfed20593545bfda121821365e9",
+      "rows": 433,
+      "valid": 433,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 125,
+        "direct": 44,
+        "chaotic": 112,
+        "finish": 73,
+        "set_play": 22,
+        "build_up": 36,
+        "transition": 17,
+        "quick_break": 4
+      },
+      "phaseSeconds": {
+        "create": 1048.2,
+        "direct": 160.49999999999997,
+        "chaotic": 344.4000000000002,
+        "finish": 660.5,
+        "set_play": 150.3,
+        "build_up": 280,
+        "transition": 178.3,
+        "quick_break": 38.8
+      },
+      "meanStartWidth": 37.843927710843396,
+      "meanStartLength": 53.52949397590356,
+      "shapeN": 415
+    },
+    {
+      "id": 2016236,
+      "path": "data/matches/2016236/2016236_phases_of_play.csv",
+      "sha": "8d0b1eefbbdae01260bd295d5133af6f02f8001d",
+      "rows": 485,
+      "valid": 485,
+      "invalid": 0,
+      "phaseCounts": {
+        "direct": 39,
+        "chaotic": 124,
+        "create": 148,
+        "finish": 81,
+        "transition": 12,
+        "build_up": 60,
+        "set_play": 16,
+        "quick_break": 5
+      },
+      "phaseSeconds": {
+        "direct": 123.00000000000003,
+        "chaotic": 419.7,
+        "create": 1263.3000000000004,
+        "finish": 630.0000000000001,
+        "transition": 134.00000000000003,
+        "build_up": 517.6,
+        "set_play": 143.1,
+        "quick_break": 31.4
+      },
+      "meanStartWidth": 42.13210752688172,
+      "meanStartLength": 54.63305376344091,
+      "shapeN": 465
+    },
+    {
+      "id": 2015213,
+      "path": "data/matches/2015213/2015213_phases_of_play.csv",
+      "sha": "b46c9cb5b1cdc30e2ddd5b9a316547122e1ebeff",
+      "rows": 490,
+      "valid": 490,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 163,
+        "direct": 42,
+        "build_up": 76,
+        "chaotic": 121,
+        "finish": 60,
+        "transition": 9,
+        "quick_break": 7,
+        "set_play": 12
+      },
+      "phaseSeconds": {
+        "create": 1144.3000000000002,
+        "direct": 134.60000000000005,
+        "build_up": 741.9000000000001,
+        "chaotic": 410.69999999999993,
+        "finish": 365.49999999999994,
+        "transition": 101.5,
+        "quick_break": 69.8,
+        "set_play": 71.3
+      },
+      "meanStartWidth": 41.23983263598325,
+      "meanStartLength": 52.927280334728025,
+      "shapeN": 478
+    },
+    {
+      "id": 2013725,
+      "path": "data/matches/2013725/2013725_phases_of_play.csv",
+      "sha": "90d4885a26817703b0f7736b0e47703f59c3dc41",
+      "rows": 481,
+      "valid": 481,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 145,
+        "build_up": 59,
+        "direct": 43,
+        "chaotic": 125,
+        "finish": 63,
+        "set_play": 20,
+        "transition": 13,
+        "quick_break": 13
+      },
+      "phaseSeconds": {
+        "create": 1159.6,
+        "build_up": 520.6,
+        "direct": 135.89999999999998,
+        "chaotic": 421.50000000000006,
+        "finish": 492.3000000000001,
+        "set_play": 157.20000000000005,
+        "transition": 132.7,
+        "quick_break": 94.19999999999997
+      },
+      "meanStartWidth": 40.09490153172868,
+      "meanStartLength": 53.91249452954048,
+      "shapeN": 457
+    },
+    {
+      "id": 2011166,
+      "path": "data/matches/2011166/2011166_phases_of_play.csv",
+      "sha": "0d191c3f8d3f373c41ee8110c2a196166c36e6e5",
+      "rows": 441,
+      "valid": 441,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 127,
+        "build_up": 51,
+        "direct": 36,
+        "finish": 81,
+        "set_play": 22,
+        "chaotic": 107,
+        "transition": 8,
+        "quick_break": 9
+      },
+      "phaseSeconds": {
+        "create": 867.0000000000003,
+        "build_up": 392.30000000000007,
+        "direct": 111.6,
+        "finish": 664.7000000000003,
+        "set_play": 148.4,
+        "chaotic": 342.6000000000001,
+        "transition": 111.89999999999999,
+        "quick_break": 74.20000000000002
+      },
+      "meanStartWidth": 38.845721040189105,
+      "meanStartLength": 54.56333333333339,
+      "shapeN": 423
+    },
+    {
+      "id": 2010085,
+      "path": "data/matches/2010085/2010085_phases_of_play.csv",
+      "sha": "dd1df31ea9e76118e99b8d1dc44377ebb72c4873",
+      "rows": 423,
+      "valid": 423,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 137,
+        "direct": 38,
+        "chaotic": 87,
+        "finish": 78,
+        "transition": 8,
+        "build_up": 61,
+        "set_play": 12,
+        "quick_break": 2
+      },
+      "phaseSeconds": {
+        "create": 1262.9,
+        "direct": 132.10000000000002,
+        "chaotic": 339.79999999999995,
+        "finish": 829.7,
+        "transition": 85.6,
+        "build_up": 485.79999999999984,
+        "set_play": 93.70000000000002,
+        "quick_break": 17.2
+      },
+      "meanStartWidth": 43.38832524271843,
+      "meanStartLength": 53.393373786407786,
+      "shapeN": 412
+    },
+    {
+      "id": 2007721,
+      "path": "data/matches/2007721/2007721_phases_of_play.csv",
+      "sha": "7b61a82555d8ea1fa958b5b0645e324cb08b59f0",
+      "rows": 430,
+      "valid": 430,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 143,
+        "direct": 42,
+        "build_up": 40,
+        "chaotic": 84,
+        "finish": 88,
+        "quick_break": 2,
+        "set_play": 16,
+        "transition": 15
+      },
+      "phaseSeconds": {
+        "create": 1467.1999999999998,
+        "direct": 149.20000000000005,
+        "build_up": 364.30000000000007,
+        "chaotic": 285.09999999999997,
+        "finish": 772.3000000000003,
+        "quick_break": 20.1,
+        "set_play": 73.89999999999999,
+        "transition": 212.50000000000003
+      },
+      "meanStartWidth": 41.71900237529689,
+      "meanStartLength": 54.409501187648424,
+      "shapeN": 421
+    },
+    {
+      "id": 2007448,
+      "path": "data/matches/2007448/2007448_phases_of_play.csv",
+      "sha": "aaf6577efc71bfa092998f675abb0ab4e33fb4bc",
+      "rows": 417,
+      "valid": 417,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 131,
+        "direct": 41,
+        "finish": 82,
+        "build_up": 56,
+        "transition": 10,
+        "chaotic": 75,
+        "set_play": 19,
+        "quick_break": 3
+      },
+      "phaseSeconds": {
+        "create": 1125.7999999999997,
+        "direct": 131.5,
+        "finish": 704.9999999999999,
+        "build_up": 442.5999999999999,
+        "transition": 131.3,
+        "chaotic": 235.29999999999995,
+        "set_play": 123.89999999999998,
+        "quick_break": 30.4
+      },
+      "meanStartWidth": 41.91935643564361,
+      "meanStartLength": 55.22103960396033,
+      "shapeN": 404
+    },
+    {
+      "id": 2006363,
+      "path": "data/matches/2006363/2006363_phases_of_play.csv",
+      "sha": "d97071f5b62d284d9670dfd73b64a916df8a520f",
+      "rows": 439,
+      "valid": 439,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 141,
+        "direct": 25,
+        "finish": 95,
+        "build_up": 69,
+        "chaotic": 72,
+        "transition": 12,
+        "set_play": 20,
+        "quick_break": 5
+      },
+      "phaseSeconds": {
+        "create": 1168.8000000000004,
+        "direct": 85.10000000000001,
+        "finish": 836.6000000000003,
+        "build_up": 646.5000000000001,
+        "chaotic": 210.3,
+        "transition": 141.90000000000003,
+        "set_play": 130.6,
+        "quick_break": 40.300000000000004
+      },
+      "meanStartWidth": 43.238679245283,
+      "meanStartLength": 54.41528301886796,
+      "shapeN": 424
+    },
+    {
+      "id": 2006229,
+      "path": "data/matches/2006229/2006229_phases_of_play.csv",
+      "sha": "d0a3775cbdbda49b2cf5cef2981b4bdd4eb50fa2",
+      "rows": 445,
+      "valid": 445,
+      "invalid": 0,
+      "phaseCounts": {
+        "create": 151,
+        "chaotic": 83,
+        "build_up": 69,
+        "direct": 38,
+        "set_play": 15,
+        "quick_break": 6,
+        "finish": 78,
+        "transition": 5
+      },
+      "phaseSeconds": {
+        "create": 1344.3000000000006,
+        "chaotic": 284.80000000000007,
+        "build_up": 612.6,
+        "direct": 137.90000000000003,
+        "set_play": 130.3,
+        "quick_break": 61.4,
+        "finish": 625.7000000000002,
+        "transition": 60.00000000000001
+      },
+      "meanStartWidth": 45.69136792452826,
+      "meanStartLength": 53.835023584905635,
+      "shapeN": 424
+    }
+  ],
+  "notes": "Aggregates only, not raw files. Phase labels provider-defined; simple CSV parser rejects nonmatching rows. Width/length are phase-start unweighted means, not time-weighted. No trajectory files obtained."
+}
