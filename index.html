@@ -23,9 +23,9 @@ const TacticalLab = (() => {
     '3-4-3':[[5,34],[17,13],[15,34],[17,55],[37,7],[37,25],[37,43],[37,61],[63,10],[66,34],[63,58]],
     '4-2-3-1':[[5,34],[20,9],[17,25],[17,43],[20,59],[34,23],[34,45],[55,9],[54,34],[55,59],[67,34]]
   };
-  const CAL=/*CAL_START*/{"speed":1.13,"cruise":0.26,"chase":0.9,"burst":0.65,"burstDist":15,"shotRange":30,"shotBias":0.065,"shotSpread":2.6,"passError":0.16,"passBias":0.1,"decision":12}/*CAL_END*/;
+  const CAL=/*CAL_START*/{"speed":1.13,"cruise":0.26,"chase":0.9,"burst":0.65,"burstDist":15,"shotRange":30,"shotBias":0.08,"shotSpread":2.45,"passError":0.12,"passBias":0.1,"decision":12}/*CAL_END*/;
   const SPATIAL=/*SPATIAL_START*/0.45/*SPATIAL_END*/;
-  const COORD=/*COORD_START*/{"run":0.65,"screen":0.55,"relay":0.35}/*COORD_END*/;
+  const COORD=/*COORD_START*/{"run":0.35,"screen":0.4,"relay":0.15}/*COORD_END*/;
   const defaults={formation:'4-3-3',width:1,depth:0,press:.55,direct:.5};
   const phaseNames=['attack','defend','regain','loss'];
   const unitFor=(form,n)=>n===1?'gk':n<=(form==='3-4-3'?4:5)?'def':n<=(form==='4-4-2'||form==='3-4-3'?9:form==='4-2-3-1'?10:8)?'mid':'att';
