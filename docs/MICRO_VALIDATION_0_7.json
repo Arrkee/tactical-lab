@@ -687,11 +687,243 @@
             }
           }
         }
+      },
+      {
+        "seed": 3103,
+        "standard": {
+          "row": {
+            "seed": 3103,
+            "score": [
+              1,
+              3
+            ],
+            "goals": 4,
+            "shots": 31,
+            "teamDistance": 115.34596876569032,
+            "passes": 1176,
+            "completed": 892,
+            "fouls": 16,
+            "penalties": 0,
+            "crosses": 14,
+            "highSeconds": 296.365000000026,
+            "WB": 10.369367892178817,
+            "CB": 10.026558032346367,
+            "CM": 11.606543081314356,
+            "WM": 11.956801709033261,
+            "ST": 11.698705450559272
+          },
+          "movement": {
+            "observations": 39300,
+            "meanSpeed": 1.9494184237589722,
+            "speedQ50": 2.1754951544641665,
+            "speedQ90": 2.450772926814707,
+            "speedQ95": 4.0941049120123205,
+            "speedQ99": 6.1771646296712115,
+            "above15_5": 0.0461323155216285,
+            "positiveAlignedAcceleration": {
+              "n": 13461,
+              "q50": 0.0027166092238561923,
+              "q90": 1.977420548219353,
+              "q95": 3.081974272237441,
+              "q99": 4.096734237789488
+            }
+          }
+        },
+        "empirical": {
+          "row": {
+            "seed": 3103,
+            "score": [
+              1,
+              5
+            ],
+            "goals": 6,
+            "shots": 34,
+            "teamDistance": 111.35798911546188,
+            "passes": 1223,
+            "completed": 906,
+            "fouls": 18,
+            "penalties": 0,
+            "crosses": 16,
+            "highSeconds": 281.8050000000223,
+            "WB": 9.932884356861196,
+            "CB": 9.668158495246974,
+            "CM": 11.059985581683703,
+            "WM": 11.466908112578778,
+            "ST": 12.127635906964231
+          },
+          "movement": {
+            "observations": 39336,
+            "meanSpeed": 2.005007392262599,
+            "speedQ50": 2.1712602081651293,
+            "speedQ90": 2.4488538908005677,
+            "speedQ95": 4.3091288344513945,
+            "speedQ99": 6.15308830819736,
+            "above15_5": 0.050030506406345335,
+            "positiveAlignedAcceleration": {
+              "n": 13860,
+              "q50": 0.006900706274745594,
+              "q90": 1.6434323436283593,
+              "q95": 2.7775016796804453,
+              "q99": 4.004493417032054
+            }
+          }
+        }
       }
     ],
     "notes": [
       "Same synthetic rosters and seeds; conditional receiver model changes downstream match trajectories, not a causal validation.",
-      "Movement comparison uses six matching 120-second time ranges; finite difference at 0.4s; displacements >12m/s excluded. Slight boundary/filter differences from empirical extraction."
-    ]
+      "Movement comparison uses six matching 120-second time ranges; finite difference at 0.4s; displacements >12m/s excluded. Slight boundary/filter differences from empirical extraction.",
+      "Three pairs of 90-minute runs, plus a separate old-engine regression run. Aggregate loss based on 28 preexisting targets; sample of three is too small to validate distributions. Movement summaries are means of match-level summaries, not pooled quantiles. The estimated model is opt-in; its utility is rescaled to legacy units, tactical and perception adjustments retained, and deterministic noisy argmax used rather than sampling conditional-logit probabilities."
+    ],
+    "summary": {
+      "standard": {
+        "loss": 0.04683715321112354,
+        "moments": {
+          "goals": 3.3333333333333335,
+          "shots": 25,
+          "teamDistance": 116.22735042869868,
+          "passRate": 0.7515545505935558,
+          "WB": 10.457798795364676,
+          "CB": 10.12950362848946,
+          "CM": 11.687187969634444,
+          "WM": 11.993467306693328,
+          "ST": 11.80403137711984,
+          "highSeconds": 297.4500000000259,
+          "fouls": 16.666666666666668,
+          "goalsSD": 0.4714045207910317,
+          "goalsQ25": 3,
+          "goalsQ50": 3,
+          "goalsQ75": 3.5,
+          "shotsSD": 4.898979485566356,
+          "shotsQ25": 22,
+          "shotsQ50": 25,
+          "shotsQ75": 28,
+          "foulsSD": 4.109609335312651,
+          "foulsQ25": 14,
+          "foulsQ50": 16,
+          "foulsQ75": 19,
+          "goals_shotsCorr": 0.8660254037844387,
+          "goals_foulsCorr": -0.11470786693528086,
+          "shots_foulsCorr": -0.5960395606792698,
+          "penalties": 0,
+          "crosses": 13.333333333333334
+        },
+        "terms": {
+          "goals": 0.0002728831936268972,
+          "shots": 0.00010044127474193512,
+          "teamDistance": 0.000003659353175271202,
+          "passRate": 0.0003943007911487189,
+          "WB": 8.722660283738511e-7,
+          "CB": 0.0000293151617875543,
+          "CM": 0.00000890652562570631,
+          "WM": 0.00023973753276119693,
+          "ST": 0.0004119370153879736,
+          "highSeconds": 0.00003718114885269704,
+          "fouls": 0.003197112651264877,
+          "goalsSD": 0.01925644119787611,
+          "goalsQ25": 0.0024999999999999996,
+          "goalsQ50": 0,
+          "goalsQ75": 0.00015624999999999998,
+          "shotsSD": 0.0010561918093573114,
+          "shotsQ25": 0,
+          "shotsQ50": 0,
+          "shotsQ75": 0.000011890606420927464,
+          "foulsSD": 0.001310975310109354,
+          "foulsQ25": 0.0004938271604938271,
+          "foulsQ50": 0.0005668934240362811,
+          "foulsQ75": 0.0005759999999999999,
+          "goals_shotsCorr": 0.005139065823878828,
+          "goals_foulsCorr": 0.000028627147428923618,
+          "shots_foulsCorr": 0.00254177045515115,
+          "penalties": 0.005517909778290399,
+          "crosses": 0.0029849635836792206
+        },
+        "n": 3,
+        "movement": {
+          "meanSpeed": 1.9364265436255446,
+          "speedQ50": 2.161514978362268,
+          "speedQ90": 2.4498820336215856,
+          "speedQ95": 4.0218923843157794,
+          "speedQ99": 6.11625329507989,
+          "above15_5": 0.045050005925477386,
+          "accelQ95": 3.034135540328508,
+          "accelQ99": 4.098077236772255
+        }
+      },
+      "empirical": {
+        "loss": 0.04450994150732843,
+        "moments": {
+          "goals": 3.3333333333333335,
+          "shots": 29.333333333333332,
+          "teamDistance": 109.1048861887578,
+          "passRate": 0.7616951018161805,
+          "WB": 9.701392131667633,
+          "CB": 9.425956107582357,
+          "CM": 10.854475713719765,
+          "WM": 11.27113119603568,
+          "ST": 11.867778714979053,
+          "highSeconds": 278.4150000000214,
+          "fouls": 22.333333333333332,
+          "goalsSD": 1.8856180831641267,
+          "goalsQ25": 2,
+          "goalsQ50": 2,
+          "goalsQ75": 4,
+          "shotsSD": 3.6817870057290873,
+          "shotsQ25": 27,
+          "shotsQ50": 29,
+          "shotsQ75": 31.5,
+          "foulsSD": 3.0912061651652345,
+          "foulsQ25": 21,
+          "foulsQ50": 24,
+          "foulsQ75": 24.5,
+          "goals_shotsCorr": 0.8962581595302715,
+          "goals_foulsCorr": -0.9912407071619305,
+          "shots_foulsCorr": -0.8298312484335948,
+          "penalties": 0.3333333333333333,
+          "crosses": 14.333333333333334
+        },
+        "terms": {
+          "goals": 0.0002728831936268972,
+          "shots": 0.0019791293764501146,
+          "teamDistance": 0.00034950780344546336,
+          "passRate": 0.00029481717296878795,
+          "WB": 0.00008713025117135759,
+          "CB": 0.000022630174546528068,
+          "CM": 0.0000529515547023484,
+          "WM": 0.00003668647629828442,
+          "ST": 0.00044806219398988285,
+          "highSeconds": 0.0009990144561075691,
+          "fouls": 0.00011915229637035087,
+          "goalsSD": 0.00003817125370538844,
+          "goalsQ25": 0,
+          "goalsQ50": 0.001111111111111111,
+          "goalsQ75": 0,
+          "shotsSD": 0.005027765157151945,
+          "shotsQ25": 0.0005165289256198346,
+          "shotsQ50": 0.000256,
+          "shotsQ75": 0.00007431629013079666,
+          "foulsSD": 0.005416353133512722,
+          "foulsQ25": 0.0002777777777777777,
+          "foulsQ50": 0.00020408163265306118,
+          "foulsQ75": 0.000004,
+          "goals_shotsCorr": 0.0056836549999010316,
+          "goals_foulsCorr": 0.012702043836445586,
+          "shots_foulsCorr": 0.006248822068657593,
+          "penalties": 0.00028915160835576054,
+          "crosses": 0.001998198762628239
+        },
+        "n": 3,
+        "movement": {
+          "meanSpeed": 1.9018299273192405,
+          "speedQ50": 2.1326511484706767,
+          "speedQ90": 2.4466897260340943,
+          "speedQ95": 4.260492027265962,
+          "speedQ99": 6.190639263962143,
+          "above15_5": 0.04929308021020825,
+          "accelQ95": 2.8567448706787224,
+          "accelQ99": 4.039566879265514
+        }
+      }
+    }
   }
 }
