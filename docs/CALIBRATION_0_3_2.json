@@ -299,20 +299,264 @@
         }
       ],
       "peak": 29.108586825368633
+    },
+    {
+      "p": {
+        "speed": 1.13,
+        "cruise": 0.26,
+        "chase": 0.9,
+        "burst": 0.65,
+        "burstDist": 15,
+        "shotRange": 30,
+        "shotBias": 0.065,
+        "shotSpread": 2.6,
+        "passError": 0.16,
+        "passBias": 0.1,
+        "decision": 12
+      },
+      "loss": 0.003969246005551311,
+      "moments": {
+        "goals": 3,
+        "shots": 24,
+        "teamDistance": 120.21612826350567,
+        "passRate": 0.7616946160635482,
+        "WB": 10.745071202370646,
+        "CB": 10.384928747209822,
+        "CM": 12.114193874746793,
+        "WM": 12.647079696336991,
+        "ST": 11.980850221751428,
+        "highSeconds": 306.2225000000288
+      },
+      "raw": [
+        {
+          "seed": 42,
+          "goals": 2,
+          "shots": 20,
+          "teamDistance": 120.11797471664711,
+          "passes": 1142,
+          "completed": 860,
+          "highSeconds": 305.5850000000288,
+          "peak": 27.54395580853111,
+          "WB": 10.733300854833876,
+          "CB": 10.373639644495645,
+          "CM": 12.100171644723327,
+          "WM": 12.636322164163298,
+          "ST": 11.983819923697164
+        },
+        {
+          "seed": 43,
+          "goals": 4,
+          "shots": 28,
+          "teamDistance": 120.31428181036422,
+          "passes": 1124,
+          "completed": 866,
+          "highSeconds": 306.8600000000288,
+          "peak": 26.885679642286995,
+          "WB": 10.756841549907413,
+          "CB": 10.396217849923998,
+          "CM": 12.128216104770257,
+          "WM": 12.657837228510683,
+          "ST": 11.977880519805693
+        }
+      ],
+      "peak": 27.214817725409052
+    },
+    {
+      "p": {
+        "speed": 1.12,
+        "cruise": 0.25,
+        "chase": 0.9,
+        "burst": 0.66,
+        "burstDist": 14,
+        "shotRange": 32,
+        "shotBias": 0.04,
+        "shotSpread": 2.7,
+        "passError": 0.15,
+        "passBias": 0.1,
+        "decision": 12
+      },
+      "loss": 0.01910298060069761,
+      "moments": {
+        "goals": 3,
+        "shots": 18.5,
+        "teamDistance": 118.1812249303986,
+        "passRate": 0.7588809946714032,
+        "WB": 10.434741192211956,
+        "CB": 10.081311852663415,
+        "CM": 12.014430097375959,
+        "WM": 12.533802148105575,
+        "ST": 11.642521459069386,
+        "highSeconds": 331.6350000000342
+      },
+      "raw": [
+        {
+          "seed": 42,
+          "goals": 4,
+          "shots": 21,
+          "teamDistance": 118.12883742204023,
+          "passes": 1106,
+          "completed": 854,
+          "highSeconds": 340.9650000000362,
+          "peak": 27.18031343654974,
+          "WB": 10.388511229124592,
+          "CB": 10.01789003866956,
+          "CM": 12.019176205536834,
+          "WM": 12.643183885615981,
+          "ST": 11.629048561272514
+        },
+        {
+          "seed": 43,
+          "goals": 2,
+          "shots": 16,
+          "teamDistance": 118.23361243875698,
+          "passes": 1146,
+          "completed": 855,
+          "highSeconds": 322.3050000000322,
+          "peak": 26.633275820898593,
+          "WB": 10.480971155299317,
+          "CB": 10.144733666657272,
+          "CM": 12.009683989215084,
+          "WM": 12.424420410595168,
+          "ST": 11.655994356866257
+        }
+      ],
+      "peak": 26.906794628724164
+    },
+    {
+      "p": {
+        "speed": 1.15,
+        "cruise": 0.25,
+        "chase": 0.89,
+        "burst": 0.63,
+        "burstDist": 13,
+        "shotRange": 30,
+        "shotBias": 0.1,
+        "shotSpread": 2.45,
+        "passError": 0.14,
+        "passBias": 0.06,
+        "decision": 11
+      },
+      "loss": 0.018268134313156794,
+      "moments": {
+        "goals": 2.5,
+        "shots": 25.5,
+        "teamDistance": 122.35202613500793,
+        "passRate": 0.7422945205479452,
+        "WB": 10.894372174181063,
+        "CB": 10.517921790549291,
+        "CM": 12.360109116374735,
+        "WM": 12.914946612690855,
+        "ST": 12.226664146912569,
+        "highSeconds": 355.78250000003834
+      },
+      "raw": [
+        {
+          "seed": 42,
+          "goals": 1,
+          "shots": 26,
+          "teamDistance": 122.75941867716357,
+          "passes": 1178,
+          "completed": 889,
+          "highSeconds": 359.74000000003906,
+          "peak": 26.697192562918737,
+          "WB": 10.920129106302062,
+          "CB": 10.531672332012393,
+          "CM": 12.385839057431602,
+          "WM": 12.993717465444197,
+          "ST": 12.290652329934856
+        },
+        {
+          "seed": 43,
+          "goals": 4,
+          "shots": 25,
+          "teamDistance": 121.9446335928523,
+          "passes": 1158,
+          "completed": 845,
+          "highSeconds": 351.8250000000376,
+          "peak": 27.51568172078033,
+          "WB": 10.868615242060065,
+          "CB": 10.504171249086191,
+          "CM": 12.334379175317869,
+          "WM": 12.836175759937515,
+          "ST": 12.16267596389028
+        }
+      ],
+      "peak": 27.106437141849533
+    },
+    {
+      "p": {
+        "speed": 1.12,
+        "cruise": 0.26,
+        "chase": 0.89,
+        "burst": 0.68,
+        "burstDist": 15,
+        "shotRange": 31,
+        "shotBias": 0.04,
+        "shotSpread": 2.5,
+        "passError": 0.15,
+        "passBias": 0.12,
+        "decision": 12
+      },
+      "loss": 0.015649148815105915,
+      "moments": {
+        "goals": 4,
+        "shots": 22,
+        "teamDistance": 119.54997118200558,
+        "passRate": 0.7597517730496454,
+        "WB": 10.627980651898271,
+        "CB": 10.284175358362969,
+        "CM": 12.064988710402092,
+        "WM": 12.639974923508479,
+        "ST": 11.851659402178768,
+        "highSeconds": 309.05000000002894
+      },
+      "raw": [
+        {
+          "seed": 42,
+          "goals": 7,
+          "shots": 31,
+          "teamDistance": 118.6001156819571,
+          "passes": 1131,
+          "completed": 861,
+          "highSeconds": 302.9550000000276,
+          "peak": 26.89194845539718,
+          "WB": 10.56140684479781,
+          "CB": 10.24389205007775,
+          "CM": 11.936120739654019,
+          "WM": 12.461553204497033,
+          "ST": 11.92387719027777
+        },
+        {
+          "seed": 43,
+          "goals": 1,
+          "shots": 13,
+          "teamDistance": 120.49982668205405,
+          "passes": 1125,
+          "completed": 853,
+          "highSeconds": 315.14500000003034,
+          "peak": 26.019449579331344,
+          "WB": 10.694554458998732,
+          "CB": 10.324458666648189,
+          "CM": 12.193856681150166,
+          "WM": 12.818396642519925,
+          "ST": 11.779441614079765
+        }
+      ],
+      "peak": 26.45569901736426
     }
   ],
   "selected": {
-    "speed": 1,
-    "cruise": 0.29,
-    "chase": 0.82,
-    "burst": 0.29,
-    "burstDist": 999,
-    "shotRange": 26,
-    "shotBias": 0,
-    "shotSpread": 2.1,
-    "passError": 0.24,
-    "passBias": 0,
-    "decision": 10
+    "speed": 1.13,
+    "cruise": 0.26,
+    "chase": 0.9,
+    "burst": 0.65,
+    "burstDist": 15,
+    "shotRange": 30,
+    "shotBias": 0.065,
+    "shotSpread": 2.6,
+    "passError": 0.16,
+    "passBias": 0.1,
+    "decision": 12
   },
   "holdout": [
     {
@@ -378,70 +622,71 @@
     },
     {
       "p": {
-        "speed": 1,
-        "cruise": 0.29,
-        "chase": 0.82,
-        "burst": 0.29,
-        "burstDist": 999,
-        "shotRange": 26,
-        "shotBias": 0,
-        "shotSpread": 2.1,
-        "passError": 0.24,
-        "passBias": 0,
-        "decision": 10
+        "speed": 1.13,
+        "cruise": 0.26,
+        "chase": 0.9,
+        "burst": 0.65,
+        "burstDist": 15,
+        "shotRange": 30,
+        "shotBias": 0.065,
+        "shotSpread": 2.6,
+        "passError": 0.16,
+        "passBias": 0.1,
+        "decision": 12
       },
-      "loss": 0.13840730516721328,
+      "loss": 0.0786336249388469,
       "moments": {
-        "goals": 1.5,
-        "shots": 8,
-        "teamDistance": 116.72843039006754,
-        "passRate": 0.7187102248621129,
-        "WB": 10.788309227471741,
-        "CB": 10.496947579253135,
-        "CM": 11.808002160407987,
-        "WM": 11.456673255253023,
-        "ST": 11.299533817571163,
-        "highSeconds": 225.46750000001208
+        "goals": 5.5,
+        "shots": 20.5,
+        "teamDistance": 119.48679938453809,
+        "passRate": 0.7469352014010507,
+        "WB": 10.667582158912102,
+        "CB": 10.310345304194696,
+        "CM": 12.066441397910083,
+        "WM": 12.547495559606002,
+        "ST": 11.890714536141505,
+        "highSeconds": 305.60250000002895
       },
       "raw": [
         {
           "seed": 701,
-          "goals": 2,
-          "shots": 9,
-          "teamDistance": 115.97987074180023,
-          "passes": 1189,
-          "completed": 863,
-          "highSeconds": 222.23500000001155,
-          "peak": 19.613897715807095,
-          "WB": 10.709726888125155,
-          "CB": 10.429630014076764,
-          "CM": 11.740844560171618,
-          "WM": 11.356540351266384,
-          "ST": 11.20512581313861
+          "goals": 4,
+          "shots": 17,
+          "teamDistance": 119.4595323038233,
+          "passes": 1141,
+          "completed": 861,
+          "highSeconds": 310.3300000000303,
+          "peak": 26.574100002076847,
+          "WB": 10.640729215811364,
+          "CB": 10.257848649210194,
+          "CM": 12.068993540901081,
+          "WM": 12.645769092450308,
+          "ST": 11.835896467343597
         },
         {
           "seed": 702,
-          "goals": 1,
-          "shots": 7,
-          "teamDistance": 117.47699003833486,
-          "passes": 1168,
-          "completed": 831,
-          "highSeconds": 228.7000000000126,
-          "peak": 19.65905305911976,
-          "WB": 10.866891566818326,
-          "CB": 10.564265144429504,
-          "CM": 11.875159760644358,
-          "WM": 11.55680615923966,
-          "ST": 11.393941822003718
+          "goals": 7,
+          "shots": 24,
+          "teamDistance": 119.51406646525288,
+          "passes": 1143,
+          "completed": 845,
+          "highSeconds": 300.8750000000276,
+          "peak": 26.203278500195275,
+          "WB": 10.694435102012841,
+          "CB": 10.362841959179198,
+          "CM": 12.063889254919083,
+          "WM": 12.449222026761694,
+          "ST": 11.945532604939414
         }
       ],
-      "peak": 19.636475387463427
+      "peak": 26.38868925113606
     }
   ],
   "notes": [
     "Finite candidate search, not continuous optimum. Two training and two holdout seeds, identical fictional 4-3-3 squads; high simulation noise.",
     "2024/25 official team aggregate; open-play club unweighted pass success compared to all simulated passes. Individual moments from Venzke et al. 2023, observed time 93:55 rather than 90; not normalized; no raw tracking.",
     "High speed threshold 15.5 km/h. Peak speed is diagnostic not fit to a selected leader. No independent external validation or estimated weighting matrix.",
-    "Source: https://www.bundesliga.com/en/bundesliga/stats/clubs/shots/2024-2025 ; https://www.bundesliga.com/en/bundesliga/stats/clubs/distance/2024-2025 ; https://www.bundesliga.com/en/bundesliga/stats/clubs/passes/2024-2025 ; https://www.bundesliga.com/en/bundesliga/news/trends-season-2024-2025-goals-galore-super-subs-harry-kane-32336 ; https://doi.org/10.3389/fphys.2023.1142324"
+    "Source: https://www.bundesliga.com/en/bundesliga/stats/clubs/shots/2024-2025 ; https://www.bundesliga.com/en/bundesliga/stats/clubs/distance/2024-2025 ; https://www.bundesliga.com/en/bundesliga/stats/clubs/passes/2024-2025 ; https://www.bundesliga.com/en/bundesliga/news/trends-season-2024-2025-goals-galore-super-subs-harry-kane-32336 ; https://doi.org/10.3389/fphys.2023.1142324",
+    "Second finite search narrowed ranges after observing training results. Final candidate chosen solely by training loss. Earlier baseline holdout was already observed; this is a simulation seed check, not an independent external sample."
   ]
 }
