@@ -1,0 +1,708 @@
+{
+  "baseline": {
+    "seeds": [
+      20280901,
+      20280902,
+      20280903,
+      20280904,
+      20280905,
+      20280906,
+      20280907,
+      20280908,
+      20280909,
+      20280910,
+      20280911,
+      20280912,
+      20280913,
+      20280914,
+      20280915,
+      20280916,
+      20280917,
+      20280918,
+      20280919,
+      20280920,
+      20280921,
+      20280922,
+      20280923,
+      20280924
+    ],
+    "summary": {
+      "matches": 24,
+      "stats": {
+        "goals": 3.2083333333333335,
+        "shots": 25,
+        "fouls": 17.916666666666668,
+        "teamDistance": 114.98550103648715
+      },
+      "restarts": {
+        "free_kick": {
+          "perMatch": 17.583333333333332,
+          "secondsPerMatch": 269.0916666666667,
+          "medianSeconds": 15.100000000000001
+        },
+        "goal_kick": {
+          "perMatch": 4.708333333333333,
+          "secondsPerMatch": 61.67083333333338,
+          "medianSeconds": 13.100000000000001
+        },
+        "kickoff": {
+          "perMatch": 3.2083333333333335,
+          "secondsPerMatch": 46.94583333333335,
+          "medianSeconds": 14.200000000000001
+        },
+        "penalty": {
+          "perMatch": 0.25,
+          "secondsPerMatch": 5.5375000000000005,
+          "medianSeconds": 22.150000000000002
+        },
+        "throw_in": {
+          "perMatch": 0.041666666666666664,
+          "secondsPerMatch": 0.32083333333333336,
+          "medianSeconds": 7.7
+        }
+      },
+      "phase": {
+        "attack": {
+          "windows": 85671.66666666667,
+          "p50": 2.158347499927587,
+          "p90": 2.44484506232598,
+          "p95": 4.495270770787133,
+          "launchesPerPlayerMinute": 2.254845275473086
+        },
+        "defend": {
+          "windows": 85671.66666666667,
+          "p50": 2.2495968042592565,
+          "p90": 2.4546220461803094,
+          "p95": 4.608926757712197,
+          "launchesPerPlayerMinute": 1.4871740723672426
+        },
+        "regain": {
+          "windows": 33262.916666666664,
+          "p50": 2.2555195037008504,
+          "p90": 2.5196366404009187,
+          "p95": 4.378655134339519,
+          "launchesPerPlayerMinute": 3.5603109380692213
+        },
+        "loss": {
+          "windows": 33262.916666666664,
+          "p50": 2.2838085720264174,
+          "p90": 3.9873754921831295,
+          "p95": 5.295499662825935,
+          "launchesPerPlayerMinute": 4.484362739960646
+        }
+      },
+      "inPlaySeconds": 4999.554166666666,
+      "passGaps": {
+        "events": 1114.5,
+        "n": 801.2916666666666,
+        "p50": 4.187500000000002,
+        "p90": 7.55125
+      }
+    }
+  },
+  "screen": {
+    "seeds": [
+      20280901,
+      20280902,
+      20280903,
+      20280904,
+      20280905,
+      20280906,
+      20280907,
+      20280908,
+      20280909,
+      20280910,
+      20280911,
+      20280912
+    ],
+    "results": [
+      {
+        "candidate": {
+          "id": "baseline"
+        },
+        "summary": {
+          "matches": 12,
+          "stats": {
+            "goals": 3.4166666666666665,
+            "shots": 25.416666666666668,
+            "fouls": 18.916666666666668,
+            "teamDistance": 114.37826526069044
+          },
+          "restarts": {
+            "free_kick": {
+              "perMatch": 18.583333333333332,
+              "secondsPerMatch": 284.8583333333328,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 5.083333333333333,
+              "secondsPerMatch": 66.57500000000006,
+              "medianSeconds": 13.100000000000001
+            },
+            "kickoff": {
+              "perMatch": 3.4166666666666665,
+              "secondsPerMatch": 49.958333333333336,
+              "medianSeconds": 14.200000000000001
+            },
+            "penalty": {
+              "perMatch": 0.16666666666666666,
+              "secondsPerMatch": 3.6833333333333336,
+              "medianSeconds": 22.1
+            },
+            "throw_in": {
+              "perMatch": 0.08333333333333333,
+              "secondsPerMatch": 0.6416666666666667,
+              "medianSeconds": 7.7
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 85496.66666666667,
+              "p50": 2.155555621754053,
+              "p90": 2.4449344626473652,
+              "p95": 4.478743061615506,
+              "launchesPerPlayerMinute": 2.25279995103679
+            },
+            "defend": {
+              "windows": 85496.66666666667,
+              "p50": 2.2495083333100765,
+              "p90": 2.45438924423895,
+              "p95": 4.603265010875512,
+              "launchesPerPlayerMinute": 1.503259151333659
+            },
+            "regain": {
+              "windows": 32908.333333333336,
+              "p50": 2.255301491706463,
+              "p90": 2.5237186194396632,
+              "p95": 4.387283724655256,
+              "launchesPerPlayerMinute": 3.5913079600441313
+            },
+            "loss": {
+              "windows": 32908.333333333336,
+              "p50": 2.283808129406112,
+              "p90": 3.9872764947145516,
+              "p95": 5.289621093338387,
+              "launchesPerPlayerMinute": 4.465871435054739
+            }
+          },
+          "inPlaySeconds": 4977.025000000001,
+          "passGaps": {
+            "events": 1108.8333333333333,
+            "n": 796.5,
+            "p50": 4.175000000000001,
+            "p90": 7.54
+          }
+        }
+      },
+      {
+        "candidate": {
+          "id": "quick-release",
+          "cal": {
+            "decision": 8,
+            "passBias": 0.02
+          }
+        },
+        "summary": {
+          "matches": 12,
+          "stats": {
+            "goals": 0.75,
+            "shots": 17.333333333333332,
+            "fouls": 17.083333333333332,
+            "teamDistance": 116.34120257811223
+          },
+          "restarts": {
+            "free_kick": {
+              "perMatch": 17.083333333333332,
+              "secondsPerMatch": 260.42499999999933,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 2.9166666666666665,
+              "secondsPerMatch": 38.175,
+              "medianSeconds": 13.100000000000001
+            },
+            "kickoff": {
+              "perMatch": 0.75,
+              "secondsPerMatch": 10.825000000000001,
+              "medianSeconds": 14.200000000000001
+            },
+            "throw_in": {
+              "perMatch": 0.08333333333333333,
+              "secondsPerMatch": 0.9250000000000002,
+              "medianSeconds": 11.100000000000001
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 82071.66666666667,
+              "p50": 2.1454068008205933,
+              "p90": 2.4428721282351513,
+              "p95": 4.043546361300176,
+              "launchesPerPlayerMinute": 2.522917767142073
+            },
+            "defend": {
+              "windows": 82071.66666666667,
+              "p50": 2.25111025183955,
+              "p90": 2.453230404453796,
+              "p95": 4.437656420466925,
+              "launchesPerPlayerMinute": 1.4773278826090326
+            },
+            "regain": {
+              "windows": 37903.333333333336,
+              "p50": 2.251677950770348,
+              "p90": 2.4547396528651766,
+              "p95": 3.8664084261271703,
+              "launchesPerPlayerMinute": 3.8943065423074774
+            },
+            "loss": {
+              "windows": 37903.333333333336,
+              "p50": 2.281474757853718,
+              "p90": 3.93067703841079,
+              "p95": 5.15291029486795,
+              "launchesPerPlayerMinute": 4.700738752130136
+            }
+          },
+          "inPlaySeconds": 5073.450000000001,
+          "passGaps": {
+            "events": 1285.6666666666667,
+            "n": 924.4166666666666,
+            "p50": 3.899999999999999,
+            "p90": 6.7250000000000005
+          }
+        }
+      },
+      {
+        "candidate": {
+          "id": "transition-run",
+          "transitionRun": true
+        },
+        "summary": {
+          "matches": 12,
+          "stats": {
+            "goals": 2,
+            "shots": 17.166666666666668,
+            "fouls": 19.333333333333332,
+            "teamDistance": 122.14696834019499
+          },
+          "restarts": {
+            "free_kick": {
+              "perMatch": 19.083333333333332,
+              "secondsPerMatch": 293.1249999999993,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 2.8333333333333335,
+              "secondsPerMatch": 37.35,
+              "medianSeconds": 13.150000000000002
+            },
+            "kickoff": {
+              "perMatch": 2,
+              "secondsPerMatch": 29.38333333333333,
+              "medianSeconds": 14.700000000000001
+            },
+            "throw_in": {
+              "perMatch": 0.08333333333333333,
+              "secondsPerMatch": 0.625,
+              "medianSeconds": 7.5
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 75630.83333333333,
+              "p50": 2.0756753325885655,
+              "p90": 2.4383048331910815,
+              "p95": 4.338562898602879,
+              "launchesPerPlayerMinute": 2.144825442327856
+            },
+            "defend": {
+              "windows": 75630.83333333333,
+              "p50": 2.25720760233207,
+              "p90": 2.456380373428983,
+              "p95": 4.442512548068714,
+              "launchesPerPlayerMinute": 1.150970988739865
+            },
+            "regain": {
+              "windows": 42310,
+              "p50": 3.1961297700213023,
+              "p90": 4.536362818993934,
+              "p95": 4.6128362659070925,
+              "launchesPerPlayerMinute": 2.211689503660998
+            },
+            "loss": {
+              "windows": 42310,
+              "p50": 2.2717033292767987,
+              "p90": 3.75205625967007,
+              "p95": 4.999809910066262,
+              "launchesPerPlayerMinute": 6.178198540900567
+            }
+          },
+          "inPlaySeconds": 5021.675,
+          "passGaps": {
+            "events": 1159.0833333333333,
+            "n": 767.5833333333334,
+            "p50": 4.150000000000001,
+            "p90": 7.025000000000001
+          }
+        }
+      },
+      {
+        "candidate": {
+          "id": "deflection",
+          "deflection": true
+        },
+        "summary": {
+          "matches": 12,
+          "stats": {
+            "goals": 3.25,
+            "shots": 24.916666666666668,
+            "fouls": 26.166666666666668,
+            "teamDistance": 104.24452958783415
+          },
+          "restarts": {
+            "corner": {
+              "perMatch": 0.8333333333333334,
+              "secondsPerMatch": 18.283333333333335,
+              "medianSeconds": 19.900000000000002
+            },
+            "free_kick": {
+              "perMatch": 25.916666666666668,
+              "secondsPerMatch": 398.6833333333321,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 4.083333333333333,
+              "secondsPerMatch": 53.51666666666669,
+              "medianSeconds": 13.100000000000001
+            },
+            "kickoff": {
+              "perMatch": 3.25,
+              "secondsPerMatch": 47.9,
+              "medianSeconds": 15.200000000000001
+            },
+            "penalty": {
+              "perMatch": 0.08333333333333333,
+              "secondsPerMatch": 1.8500000000000003,
+              "medianSeconds": 22.200000000000003
+            },
+            "throw_in": {
+              "perMatch": 0.08333333333333333,
+              "secondsPerMatch": 0.6416666666666667,
+              "medianSeconds": 7.7
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 82316.66666666667,
+              "p50": 2.129470088824556,
+              "p90": 2.4450700262283225,
+              "p95": 4.438970924027554,
+              "launchesPerPlayerMinute": 2.3440003797296076
+            },
+            "defend": {
+              "windows": 82316.66666666667,
+              "p50": 2.246736217375744,
+              "p90": 2.4546184543356406,
+              "p95": 4.550347104109456,
+              "launchesPerPlayerMinute": 1.5641918002575534
+            },
+            "regain": {
+              "windows": 27051.666666666668,
+              "p50": 2.257427959079283,
+              "p90": 2.6060660599333665,
+              "p95": 4.478200596077074,
+              "launchesPerPlayerMinute": 3.547944510182063
+            },
+            "loss": {
+              "windows": 27051.666666666668,
+              "p50": 2.288189142457748,
+              "p90": 4.04822434337136,
+              "p95": 5.333982593957725,
+              "launchesPerPlayerMinute": 4.601374391906075
+            }
+          },
+          "inPlaySeconds": 4581.108333333334,
+          "passGaps": {
+            "events": 986.4166666666666,
+            "n": 721.5,
+            "p50": 4.200000000000001,
+            "p90": 7.487500000000003
+          }
+        }
+      },
+      {
+        "candidate": {
+          "id": "clearance",
+          "clearance": true
+        },
+        "summary": {
+          "matches": 12,
+          "stats": {
+            "goals": 3.8333333333333335,
+            "shots": 25.75,
+            "fouls": 19.416666666666668,
+            "teamDistance": 110.65093465859688
+          },
+          "restarts": {
+            "free_kick": {
+              "perMatch": 19,
+              "secondsPerMatch": 289.94166666666575,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 4.25,
+              "secondsPerMatch": 55.75000000000003,
+              "medianSeconds": 13.100000000000001
+            },
+            "kickoff": {
+              "perMatch": 3.8333333333333335,
+              "secondsPerMatch": 55.991666666666674,
+              "medianSeconds": 14.200000000000001
+            },
+            "penalty": {
+              "perMatch": 0.25,
+              "secondsPerMatch": 5.5,
+              "medianSeconds": 22
+            },
+            "throw_in": {
+              "perMatch": 5.25,
+              "secondsPerMatch": 45.29166666666666,
+              "medianSeconds": 8.700000000000001
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 83385,
+              "p50": 2.155845301162864,
+              "p90": 2.444831009133495,
+              "p95": 4.461753550820855,
+              "launchesPerPlayerMinute": 2.334115894511576
+            },
+            "defend": {
+              "windows": 83385,
+              "p50": 2.249133092671561,
+              "p90": 2.454757252587775,
+              "p95": 4.61434815513041,
+              "launchesPerPlayerMinute": 1.5204888595191761
+            },
+            "regain": {
+              "windows": 31130,
+              "p50": 2.256119954505368,
+              "p90": 2.5613497411971786,
+              "p95": 4.429046244423316,
+              "launchesPerPlayerMinute": 3.6363247252874653
+            },
+            "loss": {
+              "windows": 31130,
+              "p50": 2.286001842455566,
+              "p90": 4.039008519193384,
+              "p95": 5.335293690879396,
+              "launchesPerPlayerMinute": 4.467098473184099
+            }
+          },
+          "inPlaySeconds": 4810.466666666666,
+          "passGaps": {
+            "events": 1058.25,
+            "n": 762.0833333333334,
+            "p50": 4.150000000000001,
+            "p90": 7.425000000000001
+          }
+        }
+      }
+    ]
+  },
+  "validation": {
+    "seeds": [
+      20281001,
+      20281002,
+      20281003,
+      20281004,
+      20281005,
+      20281006,
+      20281007,
+      20281008,
+      20281009,
+      20281010,
+      20281011,
+      20281012,
+      20281013,
+      20281014,
+      20281015,
+      20281016,
+      20281017,
+      20281018,
+      20281019,
+      20281020,
+      20281021,
+      20281022,
+      20281023,
+      20281024,
+      20281025,
+      20281026,
+      20281027,
+      20281028,
+      20281029,
+      20281030,
+      20281031,
+      20281032
+    ],
+    "results": [
+      {
+        "candidate": {
+          "id": "baseline"
+        },
+        "summary": {
+          "matches": 32,
+          "stats": {
+            "goals": 2.8125,
+            "shots": 23.59375,
+            "fouls": 18.71875,
+            "teamDistance": 112.43691997311757
+          },
+          "restarts": {
+            "free_kick": {
+              "perMatch": 18.40625,
+              "secondsPerMatch": 281.90000000000066,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 3.8125,
+              "secondsPerMatch": 49.95000000000002,
+              "medianSeconds": 13.100000000000001
+            },
+            "kickoff": {
+              "perMatch": 2.75,
+              "secondsPerMatch": 40.206250000000004,
+              "medianSeconds": 14.200000000000001
+            },
+            "penalty": {
+              "perMatch": 0.1875,
+              "secondsPerMatch": 4.153125,
+              "medianSeconds": 22.200000000000003
+            },
+            "throw_in": {
+              "perMatch": 0.0625,
+              "secondsPerMatch": 0.546875,
+              "medianSeconds": 8.75
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 83900.625,
+              "p50": 2.1559716245549154,
+              "p90": 2.444930021251925,
+              "p95": 4.494169846217615,
+              "launchesPerPlayerMinute": 2.278702440383914
+            },
+            "defend": {
+              "windows": 83900.625,
+              "p50": 2.2496956083505473,
+              "p90": 2.4551154620387243,
+              "p95": 4.627302755286848,
+              "launchesPerPlayerMinute": 1.4654966317946876
+            },
+            "regain": {
+              "windows": 32351.5625,
+              "p50": 2.255997923501636,
+              "p90": 2.5268491609289363,
+              "p95": 4.4018048916160755,
+              "launchesPerPlayerMinute": 3.5398031614892433
+            },
+            "loss": {
+              "windows": 32351.5625,
+              "p50": 2.284716225749455,
+              "p90": 3.990266584464185,
+              "p95": 5.2966731838414605,
+              "launchesPerPlayerMinute": 4.4405167090232744
+            }
+          },
+          "inPlaySeconds": 4886.115624999999,
+          "passGaps": {
+            "events": 1088.28125,
+            "n": 784.125,
+            "p50": 4.190625000000002,
+            "p90": 7.555312500000001
+          }
+        }
+      },
+      {
+        "candidate": {
+          "id": "clearance",
+          "clearance": true
+        },
+        "summary": {
+          "matches": 32,
+          "stats": {
+            "goals": 3.21875,
+            "shots": 24.71875,
+            "fouls": 17.84375,
+            "teamDistance": 113.95227913572523
+          },
+          "restarts": {
+            "free_kick": {
+              "perMatch": 17.625,
+              "secondsPerMatch": 269.3750000000005,
+              "medianSeconds": 15.100000000000001
+            },
+            "goal_kick": {
+              "perMatch": 3.90625,
+              "secondsPerMatch": 51.15312499999999,
+              "medianSeconds": 13.100000000000001
+            },
+            "kickoff": {
+              "perMatch": 3.1875,
+              "secondsPerMatch": 46.64375000000004,
+              "medianSeconds": 14.200000000000001
+            },
+            "penalty": {
+              "perMatch": 0.15625,
+              "secondsPerMatch": 3.45,
+              "medianSeconds": 22.1
+            },
+            "throw_in": {
+              "perMatch": 4.9375,
+              "secondsPerMatch": 43.33437500000002,
+              "medianSeconds": 8.75
+            }
+          },
+          "phase": {
+            "attack": {
+              "windows": 84405.3125,
+              "p50": 2.1580065420382435,
+              "p90": 2.44478678518582,
+              "p95": 4.451167661027724,
+              "launchesPerPlayerMinute": 2.2951597151368177
+            },
+            "defend": {
+              "windows": 84405.3125,
+              "p50": 2.2499294834166053,
+              "p90": 2.454804936443562,
+              "p95": 4.6065051135253805,
+              "launchesPerPlayerMinute": 1.4675748213876465
+            },
+            "regain": {
+              "windows": 33110.3125,
+              "p50": 2.2555525679329125,
+              "p90": 2.538702258417089,
+              "p95": 4.408245079677348,
+              "launchesPerPlayerMinute": 3.585817412199256
+            },
+            "loss": {
+              "windows": 33110.3125,
+              "p50": 2.2837443602497265,
+              "p90": 4.0060114261910025,
+              "p95": 5.307410894950014,
+              "launchesPerPlayerMinute": 4.476897435733202
+            }
+          },
+          "inPlaySeconds": 4943.200000000001,
+          "passGaps": {
+            "events": 1102.0625,
+            "n": 788.3125,
+            "p50": 4.200000000000001,
+            "p90": 7.5215625
+          }
+        }
+      }
+    ]
+  }
+}

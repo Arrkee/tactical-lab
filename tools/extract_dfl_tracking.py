@@ -15,7 +15,7 @@ STRIDE = 10
 MAX_MPS = 12.5
 
 
-def read_tracks(path, roster):
+def read_tracks(path, roster, on_ball=None):
     tracks = []
     ball_frames = {}
     stoppages = 0
@@ -25,6 +25,8 @@ def read_tracks(path, roster):
         half = node.attrib["GameSection"]
         person = node.attrib["PersonId"]
         if node.attrib["TeamId"] == "BALL":
+            if on_ball is not None:
+                on_ball(half, node)
             ball_frames[half] = {
                 int(f.attrib["N"]) for f in node
                 if f.get("BallStatus") == "1"

@@ -1,0 +1,195 @@
+{
+  "matches": [
+    {
+      "match": "J03WMX",
+      "restartEvents": {
+        "corner": 10,
+        "dropped_ball": 2,
+        "free_kick": 20,
+        "goal_kick": 14,
+        "kickoff": 5,
+        "penalty": 1,
+        "throw_in": 52
+      },
+      "restarts": {
+        "corner": {
+          "count": 10,
+          "totalSeconds": 359.96,
+          "medianSeconds": 33.54
+        },
+        "free_kick": {
+          "count": 12,
+          "totalSeconds": 357.88,
+          "medianSeconds": 26.68
+        },
+        "goal_kick": {
+          "count": 5,
+          "totalSeconds": 92.44,
+          "medianSeconds": 13.68
+        },
+        "kickoff": {
+          "count": 2,
+          "totalSeconds": 144.12,
+          "medianSeconds": 72.06
+        },
+        "offside": {
+          "count": 1,
+          "totalSeconds": 19.68,
+          "medianSeconds": 19.68
+        },
+        "penalty": {
+          "count": 1,
+          "totalSeconds": 119.0,
+          "medianSeconds": 119.0
+        },
+        "period_boundary": {
+          "count": 2,
+          "totalSeconds": 8.6,
+          "medianSeconds": 4.3
+        },
+        "throw_in": {
+          "count": 43,
+          "totalSeconds": 688.76,
+          "medianSeconds": 13.84
+        },
+        "unmatched": {
+          "count": 27,
+          "totalSeconds": 633.48,
+          "medianSeconds": 13.56
+        }
+      },
+      "phase": {
+        "attack": {
+          "windows": 53470,
+          "p50": 1.964,
+          "p90": 4.161,
+          "p95": 4.829,
+          "launchesPerPlayerMinute": 1.032
+        },
+        "defend": {
+          "windows": 53470,
+          "p50": 2.482,
+          "p90": 4.678,
+          "p95": 5.402,
+          "launchesPerPlayerMinute": 1.069
+        },
+        "regain": {
+          "windows": 25580,
+          "p50": 2.106,
+          "p90": 4.353,
+          "p95": 5.216,
+          "launchesPerPlayerMinute": 1.196
+        },
+        "loss": {
+          "windows": 25580,
+          "p50": 2.373,
+          "p90": 4.657,
+          "p95": 5.472,
+          "launchesPerPlayerMinute": 1.39
+        }
+      },
+      "passGaps": {
+        "events": 861,
+        "matched": 791,
+        "n": 564,
+        "p50": 2.66,
+        "p90": 5.158
+      }
+    },
+    {
+      "match": "J03WN1",
+      "restartEvents": {
+        "corner": 7,
+        "dropped_ball": 3,
+        "free_kick": 27,
+        "goal_kick": 16,
+        "kickoff": 5,
+        "throw_in": 46
+      },
+      "restarts": {
+        "corner": {
+          "count": 6,
+          "totalSeconds": 195.96,
+          "medianSeconds": 32.4
+        },
+        "dropped_ball": {
+          "count": 3,
+          "totalSeconds": 175.64,
+          "medianSeconds": 56.84
+        },
+        "free_kick": {
+          "count": 17,
+          "totalSeconds": 728.12,
+          "medianSeconds": 35.24
+        },
+        "goal_kick": {
+          "count": 5,
+          "totalSeconds": 148.4,
+          "medianSeconds": 30.8
+        },
+        "kickoff": {
+          "count": 3,
+          "totalSeconds": 227.8,
+          "medianSeconds": 75.68
+        },
+        "offside": {
+          "count": 1,
+          "totalSeconds": 40.08,
+          "medianSeconds": 40.08
+        },
+        "period_boundary": {
+          "count": 1,
+          "totalSeconds": 2.04,
+          "medianSeconds": 2.04
+        },
+        "throw_in": {
+          "count": 22,
+          "totalSeconds": 417.8,
+          "medianSeconds": 18.22
+        },
+        "unmatched": {
+          "count": 47,
+          "totalSeconds": 991.44,
+          "medianSeconds": 16.4
+        }
+      },
+      "phase": {
+        "attack": {
+          "windows": 34935,
+          "p50": 1.831,
+          "p90": 4.188,
+          "p95": 4.937,
+          "launchesPerPlayerMinute": 1.061
+        },
+        "defend": {
+          "windows": 34624,
+          "p50": 2.052,
+          "p90": 4.494,
+          "p95": 5.28,
+          "launchesPerPlayerMinute": 1.248
+        },
+        "regain": {
+          "windows": 24611,
+          "p50": 2.143,
+          "p90": 4.542,
+          "p95": 5.381,
+          "launchesPerPlayerMinute": 1.335
+        },
+        "loss": {
+          "windows": 24487,
+          "p50": 2.345,
+          "p90": 4.879,
+          "p95": 5.656,
+          "launchesPerPlayerMinute": 1.317
+        }
+      },
+      "passGaps": {
+        "events": 609,
+        "matched": 506,
+        "n": 304,
+        "p50": 2.434,
+        "p90": 5.037
+      }
+    }
+  ]
+}
