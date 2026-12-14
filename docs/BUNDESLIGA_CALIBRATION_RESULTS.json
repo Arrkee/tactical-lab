@@ -1,0 +1,595 @@
+{
+  "movement": {
+    "engineSha256": "bcfbc490b206a62b4919432f1b5bed5b9c39097ae309becec12905f0fa33a0fd",
+    "baseCal": {
+      "speed": 1.13,
+      "cruise": 0.26,
+      "chase": 0.9,
+      "burst": 0.65,
+      "burstDist": 15,
+      "shotRange": 30,
+      "shotBias": 0.09,
+      "shotSpread": 2.35,
+      "passError": 0.09,
+      "passBias": 0.1,
+      "decision": 12
+    },
+    "baseTech": {
+      "variety": 0.22,
+      "foulRate": 0.43,
+      "duel": 0.65,
+      "boxFoulScale": 0.12
+    },
+    "screenN": 8,
+    "trainN": 20,
+    "validationN": 28,
+    "trainStart": 20270301,
+    "validationStart": 20280301,
+    "metrics": {
+      "goals": {
+        "target": 3.235294,
+        "scale": 3.235294,
+        "weight": 0.12
+      },
+      "goalsSD": {
+        "target": 1.756542,
+        "scale": 1.756542,
+        "weight": 0.04
+      },
+      "shots": {
+        "target": 26.130719,
+        "scale": 26.130719,
+        "weight": 0.12
+      },
+      "fouls": {
+        "target": 19.836601,
+        "scale": 19.836601,
+        "weight": 0.06
+      },
+      "teamDistance": {
+        "target": 118.408987,
+        "scale": 118.408987,
+        "weight": 0.12
+      },
+      "playerShotsP50": {
+        "target": 0.979622,
+        "scale": 1,
+        "weight": 0.06
+      },
+      "playerShotsP90": {
+        "target": 2.585666,
+        "scale": 2.585666,
+        "weight": 0.08
+      },
+      "outfieldP50": {
+        "target": 2.168,
+        "scale": 2.168,
+        "weight": 0.16
+      },
+      "outfieldP90": {
+        "target": 4.494,
+        "scale": 4.494,
+        "weight": 0.14
+      },
+      "outfieldP95": {
+        "target": 5.287,
+        "scale": 5.287,
+        "weight": 0.1
+      }
+    },
+    "selected": {
+      "id": "low-cruise",
+      "cal": {
+        "cruise": 0.32,
+        "burstDist": 11
+      },
+      "tech": {
+        "foulRate": 0.35
+      }
+    },
+    "improvedLoss": false,
+    "screen": [
+      {
+        "candidate": {
+          "id": "baseline",
+          "cal": {},
+          "tech": {}
+        },
+        "loss": 0.08802147540016328
+      },
+      {
+        "candidate": {
+          "id": "cruise",
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11
+          }
+        },
+        "loss": 0.08990137484601651
+      },
+      {
+        "candidate": {
+          "id": "cruise-fewer-fouls",
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.32
+          }
+        },
+        "loss": 0.1404416422568862
+      },
+      {
+        "candidate": {
+          "id": "moderate",
+          "cal": {
+            "cruise": 0.36,
+            "burstDist": 12
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.10838213630414846
+      },
+      {
+        "candidate": {
+          "id": "moderate-short-burst",
+          "cal": {
+            "cruise": 0.36,
+            "burstDist": 10
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.11485459999973732
+      },
+      {
+        "candidate": {
+          "id": "low-cruise",
+          "cal": {
+            "cruise": 0.32,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.35
+          }
+        },
+        "loss": 0.07214977416587405
+      },
+      {
+        "candidate": {
+          "id": "moderate-more-shots",
+          "cal": {
+            "cruise": 0.36,
+            "burstDist": 12,
+            "shotRange": 32,
+            "shotBias": 0.11
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.10627074784585094
+      },
+      {
+        "candidate": {
+          "id": "wide-speed-range",
+          "cal": {
+            "speed": 1.18,
+            "cruise": 0.36,
+            "burstDist": 13
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.07445274693314012
+      }
+    ],
+    "train": [
+      {
+        "candidate": {
+          "id": "baseline",
+          "cal": {},
+          "tech": {}
+        },
+        "loss": 0.08792006116128614
+      },
+      {
+        "candidate": {
+          "id": "low-cruise",
+          "cal": {
+            "cruise": 0.32,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.35
+          }
+        },
+        "loss": 0.07291665750681792
+      },
+      {
+        "candidate": {
+          "id": "wide-speed-range",
+          "cal": {
+            "speed": 1.18,
+            "cruise": 0.36,
+            "burstDist": 13
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.07937094976966684
+      }
+    ],
+    "validation": [
+      {
+        "candidate": {
+          "id": "baseline",
+          "cal": {},
+          "tech": {}
+        },
+        "loss": 0.0930635832585503,
+        "moments": {
+          "goals": 3.25,
+          "goalsSD": 1.818118685772619,
+          "shots": 24.928571428571427,
+          "fouls": 18,
+          "teamDistance": 114.91226498048185,
+          "playerShotsP50": 0,
+          "playerShotsP90": 3.4964285714285737,
+          "outfieldP50": 2.236410782147396,
+          "outfieldP90": 2.66465334120419,
+          "outfieldP95": 4.689693613385054,
+          "outfieldP99": 6.262894010080948,
+          "inPlaySeconds": 5006.053571428572,
+          "stoppages": 26.321428571428573,
+          "openPlayPasses": 1110.0714285714287
+        },
+        "terms": {
+          "goals": 2.4793786928737803e-06,
+          "goalsSD": 4.9155886735987155e-05,
+          "shots": 0.00025397682716514784,
+          "fouls": 0.0005143353421390606,
+          "teamDistance": 0.00010464877077619845,
+          "playerShotsP50": 0.05757955577304,
+          "playerShotsP90": 0.009925570688679585,
+          "outfieldP50": 0.0001593127515290658,
+          "outfieldP90": 0.023198180461088253,
+          "outfieldP95": 0.0012763673787041208
+        }
+      },
+      {
+        "candidate": {
+          "id": "low-cruise",
+          "cal": {
+            "cruise": 0.32,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.35
+          }
+        },
+        "loss": 0.0948575762575019,
+        "moments": {
+          "goals": 2,
+          "goalsSD": 1.5869840952317444,
+          "shots": 25.321428571428573,
+          "fouls": 23.607142857142858,
+          "teamDistance": 128.16382359976564,
+          "playerShotsP50": 0,
+          "playerShotsP90": 1.7678571428571432,
+          "outfieldP50": 2.621352518821531,
+          "outfieldP90": 4.063265851386246,
+          "outfieldP95": 5.375959896997628,
+          "outfieldP99": 6.555801370451143,
+          "inPlaySeconds": 4942.482142857142,
+          "stoppages": 30.428571428571427,
+          "openPlayPasses": 1143.4285714285713
+        },
+        "terms": {
+          "goals": 0.017494212816108173,
+          "goalsSD": 0.0003727168242301886,
+          "shots": 0.00011510318330712168,
+          "fouls": 0.002167825233829553,
+          "teamDistance": 0.000814426530692566,
+          "playerShotsP50": 0.05757955577304,
+          "playerShotsP90": 0.00800292518792668,
+          "outfieldP50": 0.006996381664255201,
+          "outfieldP90": 0.0012861170850300581,
+          "outfieldP95": 2.8311959082354053e-05
+        }
+      }
+    ]
+  },
+  "stoppages": {
+    "engineSha256": "bcfbc490b206a62b4919432f1b5bed5b9c39097ae309becec12905f0fa33a0fd",
+    "baseCal": {
+      "speed": 1.13,
+      "cruise": 0.26,
+      "chase": 0.9,
+      "burst": 0.65,
+      "burstDist": 15,
+      "shotRange": 30,
+      "shotBias": 0.09,
+      "shotSpread": 2.35,
+      "passError": 0.09,
+      "passBias": 0.1,
+      "decision": 12
+    },
+    "baseTech": {
+      "variety": 0.22,
+      "foulRate": 0.43,
+      "duel": 0.65,
+      "boxFoulScale": 0.12
+    },
+    "screenN": 6,
+    "trainN": 16,
+    "validationN": 20,
+    "trainStart": 20270501,
+    "validationStart": 20280501,
+    "metrics": {
+      "goals": {
+        "target": 3.235294,
+        "scale": 3.235294,
+        "weight": 0.108
+      },
+      "goalsSD": {
+        "target": 1.756542,
+        "scale": 1.756542,
+        "weight": 0.036000000000000004
+      },
+      "shots": {
+        "target": 26.130719,
+        "scale": 26.130719,
+        "weight": 0.108
+      },
+      "fouls": {
+        "target": 19.836601,
+        "scale": 19.836601,
+        "weight": 0.054
+      },
+      "teamDistance": {
+        "target": 118.408987,
+        "scale": 118.408987,
+        "weight": 0.108
+      },
+      "playerShotsP50": {
+        "target": 0.979622,
+        "scale": 1,
+        "weight": 0.054
+      },
+      "playerShotsP90": {
+        "target": 2.585666,
+        "scale": 2.585666,
+        "weight": 0.07200000000000001
+      },
+      "outfieldP50": {
+        "target": 2.168,
+        "scale": 2.168,
+        "weight": 0.14400000000000002
+      },
+      "outfieldP90": {
+        "target": 4.494,
+        "scale": 4.494,
+        "weight": 0.12600000000000003
+      },
+      "outfieldP95": {
+        "target": 5.287,
+        "scale": 5.287,
+        "weight": 0.09000000000000001
+      },
+      "inPlaySeconds": {
+        "target": 2883.240619074744,
+        "scale": 2883.240619074744,
+        "weight": 0.1
+      }
+    },
+    "selected": {
+      "id": "rest-4x-cruise",
+      "restartScale": 4,
+      "cal": {
+        "cruise": 0.4,
+        "burstDist": 11
+      },
+      "tech": {
+        "foulRate": 0.34
+      }
+    },
+    "improvedLoss": true,
+    "screen": [
+      {
+        "candidate": {
+          "id": "baseline",
+          "cal": {},
+          "tech": {}
+        },
+        "loss": 0.13154569891588114
+      },
+      {
+        "candidate": {
+          "id": "rest-2x",
+          "restartScale": 2
+        },
+        "loss": 0.11391728126958017
+      },
+      {
+        "candidate": {
+          "id": "rest-4x",
+          "restartScale": 4
+        },
+        "loss": 0.11148844157929555
+      },
+      {
+        "candidate": {
+          "id": "rest-4x-cruise",
+          "restartScale": 4,
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.09792284695858815
+      },
+      {
+        "candidate": {
+          "id": "rest-6x-cruise",
+          "restartScale": 6,
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.14664327559015564
+      },
+      {
+        "candidate": {
+          "id": "rest-4x-shots",
+          "restartScale": 4,
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11,
+            "shotRange": 34,
+            "shotBias": 0.15
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.09909466205257221
+      }
+    ],
+    "train": [
+      {
+        "candidate": {
+          "id": "baseline",
+          "cal": {},
+          "tech": {}
+        },
+        "loss": 0.1314492182596217
+      },
+      {
+        "candidate": {
+          "id": "rest-4x-cruise",
+          "restartScale": 4,
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.09332685271031756
+      },
+      {
+        "candidate": {
+          "id": "rest-4x-shots",
+          "restartScale": 4,
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11,
+            "shotRange": 34,
+            "shotBias": 0.15
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.10528682327343399
+      }
+    ],
+    "validation": [
+      {
+        "candidate": {
+          "id": "baseline",
+          "cal": {},
+          "tech": {}
+        },
+        "loss": 0.13508750714010975,
+        "moments": {
+          "goals": 3.2,
+          "goalsSD": 2.3753116139062462,
+          "shots": 24.35,
+          "fouls": 17.25,
+          "teamDistance": 115.55578422750743,
+          "playerShotsP50": 0,
+          "playerShotsP90": 2.7600000000000007,
+          "outfieldP50": 2.241156915238043,
+          "outfieldP90": 2.6661614043957007,
+          "outfieldP95": 4.67988674808417,
+          "inPlaySeconds": 5017.255,
+          "outfieldP99": 6.265468437130267,
+          "stoppages": 25.75,
+          "openPlayPasses": 1123.95
+        },
+        "terms": {
+          "goals": 1.2852807810925463e-05,
+          "goalsSD": 0.004467282127287495,
+          "shots": 0.0005015472126928763,
+          "fouls": 0.0009181594878113222,
+          "teamDistance": 6.270753060717974e-05,
+          "playerShotsP50": 0.051821600195736,
+          "playerShotsP90": 0.00032730439484090855,
+          "outfieldP50": 0.00016396634109120065,
+          "outfieldP90": 0.0208439535054883,
+          "outfieldP95": 0.00118676113136111,
+          "inPlaySeconds": 0.05478137240538244
+        }
+      },
+      {
+        "candidate": {
+          "id": "rest-4x-cruise",
+          "restartScale": 4,
+          "cal": {
+            "cruise": 0.4,
+            "burstDist": 11
+          },
+          "tech": {
+            "foulRate": 0.34
+          }
+        },
+        "loss": 0.10229634515469027,
+        "moments": {
+          "goals": 1.8,
+          "goalsSD": 1.2396943596157717,
+          "shots": 20.9,
+          "fouls": 18.2,
+          "teamDistance": 105.30685297703096,
+          "playerShotsP50": 0,
+          "playerShotsP90": 2.0950000000000024,
+          "outfieldP50": 2.481262509444658,
+          "outfieldP90": 4.065869573031023,
+          "outfieldP95": 5.350483580438109,
+          "inPlaySeconds": 3935.875,
+          "outfieldP99": 6.666915350917828,
+          "stoppages": 25.05,
+          "openPlayPasses": 945.8
+        },
+        "terms": {
+          "goals": 0.021255826160489953,
+          "goalsSD": 0.003116811226819592,
+          "shots": 0.004327567153250903,
+          "fouls": 0.00036757407118325023,
+          "teamDistance": 0.001322325884124731,
+          "playerShotsP50": 0.051821600195736,
+          "playerShotsP90": 0.0025927436384219527,
+          "outfieldP50": 0.0030064970466499633,
+          "outfieldP90": 0.00114355378820757,
+          "outfieldP95": 1.2976175603283051e-05,
+          "inPlaySeconds": 0.013328869814203094
+        }
+      }
+    ]
+  }
+}

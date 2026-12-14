@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "leagueMatchGoals": "https://www.xgtables.io/understat-archive/bundesliga/2025-26/",
+    "clubShots": "https://www.bundesliga.com/en/bundesliga/stats/clubs/shots/2025-2026",
+    "clubFouls": "https://www.bundesliga.com/en/bundesliga/stats/clubs/fouls/2025-2026",
+    "clubDistance": "https://www.bundesliga.com/en/bundesliga/stats/clubs/distance/2025-2026",
+    "playerShots": "https://www.xgtables.io/history/bundesliga/2025/index.html?fixture=19433680",
+    "tracking": "https://doi.org/10.6084/m9.figshare.28196177",
+    "trackingPaper": "https://doi.org/10.1038/s41597-025-04505-y",
+    "trackingLicense": "CC BY 4.0, data provided by DFL"
+  },
+  "trackingMatches": [
+    {"id":"J03WMX","grossSeconds":5838.60,"inPlaySeconds":3414.68,"outfieldP50":2.251,"outfieldP90":4.462,"outfieldP95":5.239,"outfieldP99":6.776},
+    {"id":"J03WN1","grossSeconds":5662.36,"inPlaySeconds":2735.04,"outfieldP50":2.085,"outfieldP90":4.526,"outfieldP95":5.335,"outfieldP99":6.918}
+  ],
+  "metrics": {
+    "goals": {"target":3.235294,"scale":3.235294,"weight":0.12},
+    "goalsSD": {"target":1.756542,"scale":1.756542,"weight":0.04},
+    "shots": {"target":26.130719,"scale":26.130719,"weight":0.12},
+    "fouls": {"target":19.836601,"scale":19.836601,"weight":0.06},
+    "teamDistance": {"target":118.408987,"scale":118.408987,"weight":0.12},
+    "playerShotsP50": {"target":0.979622,"scale":1,"weight":0.06},
+    "playerShotsP90": {"target":2.585666,"scale":2.585666,"weight":0.08},
+    "outfieldP50": {"target":2.168,"scale":2.168,"weight":0.16},
+    "outfieldP90": {"target":4.494,"scale":4.494,"weight":0.14},
+    "outfieldP95": {"target":5.287,"scale":5.287,"weight":0.10}
+  }
+}

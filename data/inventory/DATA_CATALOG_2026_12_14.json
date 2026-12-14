@@ -23,8 +23,9 @@
       "url": "https://doi.org/10.6084/m9.figshare.28196177",
       "mirror": "https://huggingface.co/datasets/pysport/idsse-data/tree/main",
       "paper": "https://doi.org/10.1038/s41597-025-04505-y",
-      "status": "blocked",
-      "detail": "Actual mirror file listing confirmed; 21 XML files, 2.63 GB; DNS requests to Hugging Face and Figshare failed. Match IDs from file listing, not conflicting README: J03WMX,J03WN1,J03WOH,J03WOY,J03WPY,J03WQQ,J03WR9."
+      "status": "sample_read",
+      "detail": "Downloaded and parsed all six XMLs for both first-division matches (J03WMX, J03WN1). The five second-division matches are listed. Source XMLs are available from the linked mirror.",
+      "audit": "data/inventory/DFL_IDSSE_MANIFEST.json"
     },
     {
       "id": "METRICA",
