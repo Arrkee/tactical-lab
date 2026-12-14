@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-14",
+  "purpose": "Data-first inventory. No engine change or parameter estimation in this stage.",
+  "statusDefinitions": {
+    "sample_read": "Raw records fetched and inspected in tool session; only audit/derived summaries retained",
+    "manifest_read": "Actual match index/file inventory retrieved; not all data files acquired",
+    "documented": "Provider listing or paper confirmed; bytes not acquired",
+    "blocked": "Access obstacle confirmed",
+    "review": "License or terms review needed before further model use/public redistribution"
+  },
+  "sources": [
+    {
+      "id": "DFL_IDSSE",
+      "priority": 1,
+      "coverage": "7 matches, Bundesliga 2022/23 (2 first division, 5 second division); 25Hz",
+      "data": [
+        "all-player tracking",
+        "ball tracking",
+        "synchronized events",
+        "metadata"
+      ],
+      "license": "CC BY 4.0, cite Bassek et al. (2025) and DFL",
+      "url": "https://doi.org/10.6084/m9.figshare.28196177",
+      "mirror": "https://huggingface.co/datasets/pysport/idsse-data/tree/main",
+      "paper": "https://doi.org/10.1038/s41597-025-04505-y",
+      "status": "blocked",
+      "detail": "Actual mirror file listing confirmed; 21 XML files, 2.63 GB; DNS requests to Hugging Face and Figshare failed. Match IDs from file listing, not conflicting README: J03WMX,J03WN1,J03WOH,J03WOY,J03WPY,J03WQQ,J03WR9."
+    },
+    {
+      "id": "METRICA",
+      "priority": 1,
+      "coverage": "3 anonymous games, 25Hz",
+      "data": [
+        "tracking",
+        "events"
+      ],
+      "license": "Provider requests Metrica Sports attribution; confirm redistribution separately",
+      "url": "https://github.com/metrica-sports/sample-data",
+      "status": "sample_read",
+      "detail": "Games 1–2: six 120-second windows per match used in 0.7; derived features saved. Game 3: 18,000 frames, 396,000 player coordinate pairs, 11,303 ball-valid frames, 3,620 events. Full tracking not retained; verify slot identity.",
+      "audit": "data/inventory/METRICA_GAME3_2026_12_14.json"
+    },
+    {
+      "id": "SKILLCORNER",
+      "priority": 1,
+      "coverage": "20 match IDs in 2024/25 Australian A-League; README says 10; all 20 phase files readable",
+      "data": [
+        "10Hz broadcast tracking",
+        "dynamic events",
+        "phases",
+        "season physical, off-ball and passing aggregates",
+        "25Hz body pose for 2 games"
+      ],
+      "license": "Repository MIT notice refers to software; provider requests attribution. Confirm data redistribution conditions separately.",
+      "url": "https://github.com/SkillCorner/opendata",
+      "status": "sample_read",
+      "detail": "20 phase files, 8834 rows, zero rejected by basic CSV check. One full dynamic-event file (4142 rows), match metadata; 3 season aggregate tables (406,407,407 rows; not unique players). Tracking sample returned Git LFS pointer only, 89,543,442 bytes indicated; body pose full files on HF, not acquired. Detected vs extrapolated flag required.",
+      "audit": "data/inventory/SKILLCORNER_PHASES_2026_12_14.json"
+    },
+    {
+      "id": "DRIBLAB",
+      "priority": 2,
+      "coverage": "10 European top-flight/Champions League matches described",
+      "data": [
+        "10Hz broadcast tracking",
+        "velocities",
+        "accelerations",
+        "visibility"
+      ],
+      "url": "https://github.com/driblab/open-data",
+      "license": "Not verified",
+      "status": "blocked",
+      "detail": "README fetched; dataset-1 directory request 404. No raw trajectory."
+    },
+    {
+      "id": "SOCCERTRACK_V2",
+      "priority": 2,
+      "coverage": "10 university-level amateur full matches",
+      "data": [
+        "GSR 2D pitch coordinates",
+        "ball action annotations",
+        "panoramic video"
+      ],
+      "license": "CC BY 4.0 dataset; MIT code; access gate may require user acceptance",
+      "url": "https://github.com/AtomScott/SoccerTrack-v2",
+      "mirror": "https://huggingface.co/datasets/atomscott/soccertrack-v2",
+      "status": "documented",
+      "detail": "README acquired; annotation files not acquired. Domain shift; use as measurement/movement robustness rather than elite tactical target."
+    },
+    {
+      "id": "PFF_WC2022",
+      "priority": 2,
+      "coverage": "64 World Cup matches",
+      "data": [
+        "broadcast tracking",
+        "event data",
+        "grades"
+      ],
+      "license": "Access form and terms review needed; no registration performed",
+      "url": "https://www.blog.fc.pff.com/blog/enhanced-2022-world-cup-dataset",
+      "status": "documented",
+      "detail": "Provider announcement verified; no data acquired."
+    },
+    {
+      "id": "STATSBOMB",
+      "priority": 1,
+      "coverage": "80 competition-season entries, 24 competition IDs in index; Bundesliga 2023/24 34 matches listed",
+      "data": [
+        "event data",
+        "selected event-time 360 snapshots"
+      ],
+      "license": "Public data agreement and attribution/logo requirement; confirm product use before further fitting or public release",
+      "url": "https://github.com/hudl/open-data",
+      "status": "sample_read",
+      "detail": "One match 3895292: 3843 events and 3195 360 snapshots, 47465 freeze-frame player entries. Not continuous tracking, incomplete visible area and not all players identified.",
+      "audit": "data/inventory/SOURCE_FILE_AUDIT_2026_12_14.json"
+    },
+    {
+      "id": "IMPECT",
+      "priority": 1,
+      "coverage": "306 matches Bundesliga 2023/24 index read",
+      "data": [
+        "events",
+        "event KPIs",
+        "player match KPIs",
+        "lineups",
+        "substitutions"
+      ],
+      "license": "Separate LICENSE.pdf agreement; attribution/logo required; full conditions pending",
+      "url": "https://github.com/ImpectAPI/open-data",
+      "status": "manifest_read",
+      "detail": "Match index retrieved. Event and player KPI files not yet acquired."
+    },
+    {
+      "id": "WYSCOUT_2019",
+      "priority": 1,
+      "coverage": "1941 matches, 3251294 events; 5 major leagues 2017/18 + Euro 2016/WC 2018",
+      "data": [
+        "spatiotemporal events",
+        "player and match metadata"
+      ],
+      "license": "CC BY 4.0, cite Pappalardo et al. (2019)",
+      "url": "https://figshare.com/collections/Soccer_match_event_dataset/4415000",
+      "paper": "https://doi.org/10.1038/s41597-019-0247-7",
+      "status": "documented",
+      "detail": "Original paper confirmed; raw data not acquired."
+    },
+    {
+      "id": "FOOTBALL_DATA",
+      "priority": 3,
+      "coverage": "Previously acquired 611 complete Bundesliga match rows in 2023/24 and 2024/25",
+      "data": [
+        "match scores",
+        "shots",
+        "fouls"
+      ],
+      "license": "Provider fair-use policy permits private noncommercial tools; public project use not established. Review before further data collection/use.",
+      "url": "https://football-data.co.uk/contact.php",
+      "status": "review",
+      "detail": "Previously used summaries retained in 0.6.1. No new raw acquisition."
+    }
+  ],
+  "workflow": [
+    "Acquire licensed raw data into a non-public local cache, with source revision/hash, retrieval date and license record.",
+    "Validate frame times, pitch axes and dimensions, player slots and substitutions, missing ball/player coordinates, identity and visibility flags, event synchronization.",
+    "Convert to common match/player/event/trajectory/phase tables; keep original coordinates, missingness and observed-vs-extrapolated flags. Never merge providers solely by name.",
+    "Deduplicate match identities across providers; split by match and competition/season before feature engineering and parameter fitting.",
+    "Freeze training/validation/test datasets and metric definitions. Add data only after license and quality gates."
+  ],
+  "notes": "Numbers are inventories, not disjoint match totals. Public GitHub stores audit and derived counts only; no new raw third-party data copies. No purchase/account registration. No new estimates. Full datasets are not yet staged locally."
+}
