@@ -1,0 +1,941 @@
+{
+  "source": "Metrica Sports, https://github.com/metrica-sports/sample-data",
+  "featureNames": [
+    "forward_10m",
+    "receiver_space_5m",
+    "lane_risk",
+    "distance_10m",
+    "arrival_margin_safety_signed"
+  ],
+  "baseline": {
+    "t": 1.5,
+    "b": [
+      0.7875000000000001,
+      1.0499999999999998,
+      -3.5999999999999996,
+      -0.34500000000000003,
+      0.69525
+    ],
+    "score": 1.6454425912664283
+  },
+  "model": {
+    "b": [
+      0.3044869614348544,
+      0.7772907076562435,
+      -0.8818963954130645,
+      -1.0278884905547943,
+      0.49303020410716275
+    ],
+    "iter": 176,
+    "objective": 1.5477108094931427,
+    "lambda": 0.05
+  },
+  "train": {
+    "uniform": {
+      "n": 86,
+      "nll": 2.1787829408507395,
+      "top1": 0.046511627906976744,
+      "top3": 0.19767441860465115,
+      "meanRank": 5.5813953488372094
+    },
+    "heuristic": {
+      "n": 86,
+      "nll": 1.6454425912664283,
+      "top1": 0.4418604651162791,
+      "top3": 0.7441860465116279,
+      "meanRank": 2.5232558139534884
+    },
+    "estimated": {
+      "n": 86,
+      "nll": 1.4783541110603402,
+      "top1": 0.47674418604651164,
+      "top3": 0.813953488372093,
+      "meanRank": 2.244186046511628
+    }
+  },
+  "test": {
+    "uniform": {
+      "n": 142,
+      "nll": 2.1917246134240385,
+      "top1": 0.08450704225352113,
+      "top3": 0.24647887323943662,
+      "meanRank": 5.246478873239437
+    },
+    "heuristic": {
+      "n": 142,
+      "nll": 1.7652162516850565,
+      "top1": 0.31690140845070425,
+      "top3": 0.7323943661971831,
+      "meanRank": 2.732394366197183
+    },
+    "estimated": {
+      "n": 142,
+      "nll": 1.6317569191810797,
+      "top1": 0.39436619718309857,
+      "top3": 0.7887323943661971,
+      "meanRank": 2.5211267605633805
+    }
+  },
+  "movement": [
+    {
+      "observations": 39326,
+      "meanSpeed": 1.6721898111503208,
+      "speedQ50": 1.2987536545791403,
+      "speedQ90": 3.643525411690492,
+      "speedQ95": 4.46869333873701,
+      "speedQ99": 6.307248335389148,
+      "above15_5": 0.05726491379748767,
+      "positiveAlignedAcceleration": {
+        "n": 11168,
+        "q50": 0.3662444867458481,
+        "q90": 1.4729448772531555,
+        "q95": 1.9113541654673138,
+        "q99": 2.8596497902488918
+      }
+    },
+    {
+      "observations": 39327,
+      "meanSpeed": 1.884974969783592,
+      "speedQ50": 1.5134025491008172,
+      "speedQ90": 3.767711112481164,
+      "speedQ95": 4.49941009693067,
+      "speedQ99": 6.126934207252555,
+      "above15_5": 0.06000966257278714,
+      "positiveAlignedAcceleration": {
+        "n": 12977,
+        "q50": 0.3873797590856398,
+        "q90": 1.4058593340131418,
+        "q95": 1.8128498430889048,
+        "q99": 2.742321128670937
+      }
+    }
+  ],
+  "windows": [
+    [
+      {
+        "first": 2501,
+        "last": 5500,
+        "audit": {
+          "eligible": 10,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 10,
+          "frames": 3000
+        },
+        "dirs": [
+          1,
+          -1
+        ],
+        "movement": {
+          "observations": 6553,
+          "meanSpeed": 1.5478361571577983,
+          "speedQ50": 1.281970967884997,
+          "speedQ90": 3.2268929805860136,
+          "speedQ95": 3.879196173205441,
+          "speedQ99": 5.143932040021571,
+          "above15_5": 0.0299099649015718,
+          "positiveAlignedAcceleration": {
+            "n": 1773,
+            "q50": 0.34837262463059626,
+            "q90": 1.6201351459918794,
+            "q95": 2.081587875241523,
+            "q99": 3.1052619758918
+          }
+        }
+      },
+      {
+        "first": 25001,
+        "last": 28000,
+        "audit": {
+          "eligible": 14,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 14,
+          "frames": 3000
+        },
+        "dirs": [
+          1,
+          -1
+        ],
+        "movement": {
+          "observations": 6554,
+          "meanSpeed": 1.8958085392709023,
+          "speedQ50": 1.4205059348573545,
+          "speedQ90": 4.099141475428104,
+          "speedQ95": 5.165742867647867,
+          "speedQ99": 7.172668743367868,
+          "above15_5": 0.08712236801953006,
+          "positiveAlignedAcceleration": {
+            "n": 2074,
+            "q50": 0.38334693729876107,
+            "q90": 1.4453280067423175,
+            "q95": 1.8661164587279355,
+            "q99": 2.6713014640232786
+          }
+        }
+      },
+      {
+        "first": 50001,
+        "last": 53000,
+        "audit": {
+          "eligible": 14,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 14,
+          "frames": 3000
+        },
+        "dirs": [
+          1,
+          -1
+        ],
+        "movement": {
+          "observations": 6556,
+          "meanSpeed": 1.3918615159605772,
+          "speedQ50": 1.0455392317504577,
+          "speedQ90": 3.19810391452089,
+          "speedQ95": 3.866335961824758,
+          "speedQ99": 5.291563125563708,
+          "above15_5": 0.029591214154972543,
+          "positiveAlignedAcceleration": {
+            "n": 1476,
+            "q50": 0.3597757365391227,
+            "q90": 1.4705535755220351,
+            "q95": 1.9389970398435956,
+            "q99": 2.838472714733732
+          }
+        }
+      },
+      {
+        "first": 75001,
+        "last": 78000,
+        "audit": {
+          "eligible": 20,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 20,
+          "frames": 3000
+        },
+        "dirs": [
+          -1,
+          1
+        ],
+        "movement": {
+          "observations": 6554,
+          "meanSpeed": 1.966155788633162,
+          "speedQ50": 1.5528893856656167,
+          "speedQ90": 3.969936945070913,
+          "speedQ95": 4.685153377125549,
+          "speedQ99": 6.479004729997631,
+          "above15_5": 0.07247482453463534,
+          "positiveAlignedAcceleration": {
+            "n": 2157,
+            "q50": 0.41095018751336143,
+            "q90": 1.386073602411401,
+            "q95": 1.7702276917090722,
+            "q99": 2.7848232829439112
+          }
+        }
+      },
+      {
+        "first": 100001,
+        "last": 103000,
+        "audit": {
+          "eligible": 13,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 13,
+          "frames": 3000
+        },
+        "dirs": [
+          -1,
+          1
+        ],
+        "movement": {
+          "observations": 6556,
+          "meanSpeed": 1.736639710372934,
+          "speedQ50": 1.2841062641254755,
+          "speedQ90": 4.005654844359006,
+          "speedQ95": 4.962927010485899,
+          "speedQ99": 6.879565663404176,
+          "above15_5": 0.08206223306894447,
+          "positiveAlignedAcceleration": {
+            "n": 1880,
+            "q50": 0.3566740625735784,
+            "q90": 1.385070077749584,
+            "q95": 1.8342116117355434,
+            "q99": 2.8022710205907893
+          }
+        }
+      },
+      {
+        "first": 125001,
+        "last": 128000,
+        "audit": {
+          "eligible": 16,
+          "missing": 0,
+          "distanceExcluded": 1,
+          "alignmentExcluded": 0,
+          "accepted": 15,
+          "frames": 3000
+        },
+        "dirs": [
+          -1,
+          1
+        ],
+        "movement": {
+          "observations": 6553,
+          "meanSpeed": 1.4948570014522446,
+          "speedQ50": 1.2083952054285283,
+          "speedQ90": 3.250653972580711,
+          "speedQ95": 4.126501391800234,
+          "speedQ99": 5.762587105871209,
+          "above15_5": 0.04242331756447429,
+          "positiveAlignedAcceleration": {
+            "n": 1808,
+            "q50": 0.3176206876247853,
+            "q90": 1.5171055120490409,
+            "q95": 1.999280477291556,
+            "q99": 3.0586473227332154
+          }
+        }
+      }
+    ],
+    [
+      {
+        "first": 2501,
+        "last": 5500,
+        "audit": {
+          "eligible": 33,
+          "missing": 0,
+          "distanceExcluded": 1,
+          "alignmentExcluded": 0,
+          "accepted": 32,
+          "frames": 3000
+        },
+        "dirs": [
+          -1,
+          1
+        ],
+        "movement": {
+          "observations": 6556,
+          "meanSpeed": 2.1128312036198316,
+          "speedQ50": 1.8809763662517716,
+          "speedQ90": 3.684194796525003,
+          "speedQ95": 4.193473216433914,
+          "speedQ99": 5.361318777553546,
+          "above15_5": 0.043319097010372176,
+          "positiveAlignedAcceleration": {
+            "n": 2480,
+            "q50": 0.41582790452060925,
+            "q90": 1.4167358025694412,
+            "q95": 1.8084559211838498,
+            "q99": 2.667349478309096
+          }
+        }
+      },
+      {
+        "first": 25001,
+        "last": 28000,
+        "audit": {
+          "eligible": 17,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 17,
+          "frames": 3000
+        },
+        "dirs": [
+          -1,
+          1
+        ],
+        "movement": {
+          "observations": 6554,
+          "meanSpeed": 1.7089610260457773,
+          "speedQ50": 1.4095839602289235,
+          "speedQ90": 3.3696316128875354,
+          "speedQ95": 3.999036214965251,
+          "speedQ99": 5.223602127651402,
+          "above15_5": 0.03555080866646323,
+          "positiveAlignedAcceleration": {
+            "n": 2079,
+            "q50": 0.3356034866923663,
+            "q90": 1.4167948931375909,
+            "q95": 1.8137146321932551,
+            "q99": 3.064998170745798
+          }
+        }
+      },
+      {
+        "first": 50001,
+        "last": 53000,
+        "audit": {
+          "eligible": 39,
+          "missing": 0,
+          "distanceExcluded": 4,
+          "alignmentExcluded": 0,
+          "accepted": 35,
+          "frames": 3000
+        },
+        "dirs": [
+          -1,
+          1
+        ],
+        "movement": {
+          "observations": 6556,
+          "meanSpeed": 2.1641519805385885,
+          "speedQ50": 1.6735987393357004,
+          "speedQ90": 4.1830411419146625,
+          "speedQ95": 5.157142082116451,
+          "speedQ99": 6.74053874994412,
+          "above15_5": 0.09197681513117754,
+          "positiveAlignedAcceleration": {
+            "n": 2480,
+            "q50": 0.416955894449533,
+            "q90": 1.443272193985121,
+            "q95": 1.8508153270908696,
+            "q99": 2.582594295193607
+          }
+        }
+      },
+      {
+        "first": 75001,
+        "last": 78000,
+        "audit": {
+          "eligible": 15,
+          "missing": 0,
+          "distanceExcluded": 1,
+          "alignmentExcluded": 0,
+          "accepted": 14,
+          "frames": 3000
+        },
+        "dirs": [
+          1,
+          -1
+        ],
+        "movement": {
+          "observations": 6553,
+          "meanSpeed": 1.6007130735898352,
+          "speedQ50": 1.2387739626841796,
+          "speedQ90": 3.4853292378086906,
+          "speedQ95": 4.257026795851443,
+          "speedQ99": 6.302713585558583,
+          "above15_5": 0.04867999389592553,
+          "positiveAlignedAcceleration": {
+            "n": 1827,
+            "q50": 0.3196703146587154,
+            "q90": 1.364432687019735,
+            "q95": 1.8171616359009035,
+            "q99": 2.5915713069371997
+          }
+        }
+      },
+      {
+        "first": 100001,
+        "last": 103000,
+        "audit": {
+          "eligible": 22,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 22,
+          "frames": 3000
+        },
+        "dirs": [
+          1,
+          -1
+        ],
+        "movement": {
+          "observations": 6554,
+          "meanSpeed": 1.8670540123848816,
+          "speedQ50": 1.5231936525219854,
+          "speedQ90": 3.7661777863178694,
+          "speedQ95": 4.412216449106871,
+          "speedQ99": 5.731985992491929,
+          "above15_5": 0.05614891669209643,
+          "positiveAlignedAcceleration": {
+            "n": 2182,
+            "q50": 0.3950417610754209,
+            "q90": 1.2857528281953619,
+            "q95": 1.6307642176617632,
+            "q99": 2.606934369397413
+          }
+        }
+      },
+      {
+        "first": 125001,
+        "last": 128000,
+        "audit": {
+          "eligible": 22,
+          "missing": 0,
+          "distanceExcluded": 0,
+          "alignmentExcluded": 0,
+          "accepted": 22,
+          "frames": 3000
+        },
+        "dirs": [
+          1,
+          -1
+        ],
+        "movement": {
+          "observations": 6554,
+          "meanSpeed": 1.8559404254238203,
+          "speedQ50": 1.3967090386985577,
+          "speedQ90": 4.102287328758351,
+          "speedQ95": 4.868372413250475,
+          "speedQ99": 6.307400408705419,
+          "above15_5": 0.0843759536161123,
+          "positiveAlignedAcceleration": {
+            "n": 1929,
+            "q50": 0.4141076553589662,
+            "q90": 1.468131470235102,
+            "q95": 1.8993913109984446,
+            "q99": 2.88955105904785
+          }
+        }
+      }
+    ]
+  ],
+  "blobs": [
+    [
+      "3c426dd4f442dd433bccf89e3634f91aa310cd8f",
+      "ce2e91c0e633426cec1146f4e728b72417454e3d",
+      "ff409a5680fd75acc7cebcf786827214c687478b"
+    ],
+    [
+      "decccd47c1d53960d290cb6679337eec83a8a97f",
+      "8b4d3648888cc8b033e7142919ebaea04f6328e0",
+      "e7334d8d762954a215c49e55f211855000243fdc"
+    ]
+  ],
+  "caveats": [
+    "Only 86 training and 142 held-out successful recorded passes. Choice conditional on a pass being recorded and a known receiver within candidate set. Does not estimate pass-vs-shot-vs-dribble or failed pass intent.",
+    "Full tracking state, not actual player perception; feature approximation of engine scoring, no relay, no tactical instruction or player heterogeneity. Baseline uses default direct/risk and mean judgment, with training-only scale. Not actual engine end-to-end predictions.",
+    "Regularization fixed ex ante at 0.05; no inference on population parameters, no independent players/frames assumption.",
+    "Movement uses 0.4s backward differences sampled every 0.4s including dead ball and goalkeepers; speed observations serially correlated. Positive aligned acceleration conditional on speed >1m/s, no identification of physical capacity.",
+    "Metrica anonymized matches; competition unspecified. No DFL raw tracking used."
+  ],
+  "simulator": {
+    "seeds": [
+      3101,
+      3102,
+      3103
+    ],
+    "pairs": [
+      {
+        "seed": 3101,
+        "standard": {
+          "row": {
+            "seed": 3101,
+            "score": [
+              0,
+              3
+            ],
+            "goals": 3,
+            "shots": 19,
+            "teamDistance": 114.84422715544979,
+            "passes": 1147,
+            "completed": 858,
+            "fouls": 22,
+            "penalties": 0,
+            "crosses": 12,
+            "highSeconds": 298.28500000002606,
+            "WB": 10.312035089670346,
+            "CB": 9.9804208262709,
+            "CM": 11.576879660444643,
+            "WM": 11.93816539144321,
+            "ST": 11.510714749291667
+          },
+          "movement": {
+            "observations": 39298,
+            "meanSpeed": 1.7956258533003557,
+            "speedQ50": 2.118081896751194,
+            "speedQ90": 2.445806490256819,
+            "speedQ95": 3.831628950757547,
+            "speedQ99": 6.137323458836633,
+            "above15_5": 0.0421141024988549,
+            "positiveAlignedAcceleration": {
+              "n": 12326,
+              "q50": 0.004978855205570176,
+              "q90": 2.040978670477881,
+              "q95": 3.111457039393337,
+              "q99": 4.115769392811151
+            }
+          }
+        },
+        "empirical": {
+          "row": {
+            "seed": 3101,
+            "score": [
+              1,
+              1
+            ],
+            "goals": 2,
+            "shots": 29,
+            "teamDistance": 107.73380000737178,
+            "passes": 1202,
+            "completed": 917,
+            "fouls": 25,
+            "penalties": 0,
+            "crosses": 12,
+            "highSeconds": 273.8650000000205,
+            "WB": 9.592335784034805,
+            "CB": 9.292968670920498,
+            "CM": 10.698438162536211,
+            "WM": 11.128532446316063,
+            "ST": 11.753773380418862
+          },
+          "movement": {
+            "observations": 39336,
+            "meanSpeed": 1.8317385658412113,
+            "speedQ50": 2.1074944887927876,
+            "speedQ90": 2.445702804721056,
+            "speedQ95": 4.20295654928449,
+            "speedQ99": 6.230656015151796,
+            "above15_5": 0.0484034980679276,
+            "positiveAlignedAcceleration": {
+              "n": 12576,
+              "q50": 0.028967163209157043,
+              "q90": 1.8109088017192643,
+              "q95": 2.9105897547470274,
+              "q99": 4.055847680613549
+            }
+          }
+        }
+      },
+      {
+        "seed": 3102,
+        "standard": {
+          "row": {
+            "seed": 3102,
+            "score": [
+              0,
+              3
+            ],
+            "goals": 3,
+            "shots": 25,
+            "teamDistance": 118.49185536495595,
+            "passes": 1215,
+            "completed": 909,
+            "fouls": 12,
+            "penalties": 0,
+            "crosses": 14,
+            "highSeconds": 297.7000000000257,
+            "WB": 10.69199340424487,
+            "CB": 10.381532026851113,
+            "CM": 11.87814116714433,
+            "WM": 12.085434819603517,
+            "ST": 12.202673931508578
+          },
+          "movement": {
+            "observations": 39336,
+            "meanSpeed": 2.0642353538173053,
+            "speedQ50": 2.1909678838714437,
+            "speedQ90": 2.4530666837932307,
+            "speedQ95": 4.139943290177471,
+            "speedQ99": 6.034271796731826,
+            "above15_5": 0.04690359975594875,
+            "positiveAlignedAcceleration": {
+              "n": 14545,
+              "q50": 0.001774865677294235,
+              "q90": 1.800484009734577,
+              "q95": 2.9089753093547475,
+              "q99": 4.081728079716126
+            }
+          }
+        },
+        "empirical": {
+          "row": {
+            "seed": 3102,
+            "score": [
+              0,
+              2
+            ],
+            "goals": 2,
+            "shots": 25,
+            "teamDistance": 108.22286944343973,
+            "passes": 1209,
+            "completed": 945,
+            "fouls": 24,
+            "penalties": 1,
+            "crosses": 15,
+            "highSeconds": 279.57500000002153,
+            "WB": 9.578956254106904,
+            "CB": 9.3167411565796,
+            "CM": 10.805003396939382,
+            "WM": 11.217953029212199,
+            "ST": 11.72192685755407
+          },
+          "movement": {
+            "observations": 39296,
+            "meanSpeed": 1.8687438238539116,
+            "speedQ50": 2.1191987484541137,
+            "speedQ90": 2.4455124825806593,
+            "speedQ95": 4.269390698062002,
+            "speedQ99": 6.18817346853727,
+            "above15_5": 0.04944523615635179,
+            "positiveAlignedAcceleration": {
+              "n": 13019,
+              "q50": 0.0068813708168979915,
+              "q90": 1.755896120401542,
+              "q95": 2.882143177608695,
+              "q99": 4.05835954015094
+            }
+          }
+        }
+      },
+      {
+        "seed": 3103,
+        "standard": {
+          "row": {
+            "seed": 3103,
+            "score": [
+              1,
+              3
+            ],
+            "goals": 4,
+            "shots": 31,
+            "teamDistance": 115.34596876569032,
+            "passes": 1176,
+            "completed": 892,
+            "fouls": 16,
+            "penalties": 0,
+            "crosses": 14,
+            "highSeconds": 296.365000000026,
+            "WB": 10.369367892178817,
+            "CB": 10.026558032346367,
+            "CM": 11.606543081314356,
+            "WM": 11.956801709033261,
+            "ST": 11.698705450559272
+          },
+          "movement": {
+            "observations": 39300,
+            "meanSpeed": 1.9494184237589722,
+            "speedQ50": 2.1754951544641665,
+            "speedQ90": 2.450772926814707,
+            "speedQ95": 4.0941049120123205,
+            "speedQ99": 6.1771646296712115,
+            "above15_5": 0.0461323155216285,
+            "positiveAlignedAcceleration": {
+              "n": 13461,
+              "q50": 0.0027166092238561923,
+              "q90": 1.977420548219353,
+              "q95": 3.081974272237441,
+              "q99": 4.096734237789488
+            }
+          }
+        },
+        "empirical": {
+          "row": {
+            "seed": 3103,
+            "score": [
+              1,
+              5
+            ],
+            "goals": 6,
+            "shots": 34,
+            "teamDistance": 111.35798911546188,
+            "passes": 1223,
+            "completed": 906,
+            "fouls": 18,
+            "penalties": 0,
+            "crosses": 16,
+            "highSeconds": 281.8050000000223,
+            "WB": 9.932884356861196,
+            "CB": 9.668158495246974,
+            "CM": 11.059985581683703,
+            "WM": 11.466908112578778,
+            "ST": 12.127635906964231
+          },
+          "movement": {
+            "observations": 39336,
+            "meanSpeed": 2.005007392262599,
+            "speedQ50": 2.1712602081651293,
+            "speedQ90": 2.4488538908005677,
+            "speedQ95": 4.3091288344513945,
+            "speedQ99": 6.15308830819736,
+            "above15_5": 0.050030506406345335,
+            "positiveAlignedAcceleration": {
+              "n": 13860,
+              "q50": 0.006900706274745594,
+              "q90": 1.6434323436283593,
+              "q95": 2.7775016796804453,
+              "q99": 4.004493417032054
+            }
+          }
+        }
+      }
+    ],
+    "notes": [
+      "Same synthetic rosters and seeds; conditional receiver model changes downstream match trajectories, not a causal validation.",
+      "Movement comparison uses six matching 120-second time ranges; finite difference at 0.4s; displacements >12m/s excluded. Slight boundary/filter differences from empirical extraction.",
+      "Three pairs of 90-minute runs, plus a separate old-engine regression run. Aggregate loss based on 28 preexisting targets; sample of three is too small to validate distributions. Movement summaries are means of match-level summaries, not pooled quantiles. The estimated model is opt-in; its utility is rescaled to legacy units, tactical and perception adjustments retained, and deterministic noisy argmax used rather than sampling conditional-logit probabilities."
+    ],
+    "summary": {
+      "standard": {
+        "loss": 0.04683715321112354,
+        "moments": {
+          "goals": 3.3333333333333335,
+          "shots": 25,
+          "teamDistance": 116.22735042869868,
+          "passRate": 0.7515545505935558,
+          "WB": 10.457798795364676,
+          "CB": 10.12950362848946,
+          "CM": 11.687187969634444,
+          "WM": 11.993467306693328,
+          "ST": 11.80403137711984,
+          "highSeconds": 297.4500000000259,
+          "fouls": 16.666666666666668,
+          "goalsSD": 0.4714045207910317,
+          "goalsQ25": 3,
+          "goalsQ50": 3,
+          "goalsQ75": 3.5,
+          "shotsSD": 4.898979485566356,
+          "shotsQ25": 22,
+          "shotsQ50": 25,
+          "shotsQ75": 28,
+          "foulsSD": 4.109609335312651,
+          "foulsQ25": 14,
+          "foulsQ50": 16,
+          "foulsQ75": 19,
+          "goals_shotsCorr": 0.8660254037844387,
+          "goals_foulsCorr": -0.11470786693528086,
+          "shots_foulsCorr": -0.5960395606792698,
+          "penalties": 0,
+          "crosses": 13.333333333333334
+        },
+        "terms": {
+          "goals": 0.0002728831936268972,
+          "shots": 0.00010044127474193512,
+          "teamDistance": 0.000003659353175271202,
+          "passRate": 0.0003943007911487189,
+          "WB": 8.722660283738511e-7,
+          "CB": 0.0000293151617875543,
+          "CM": 0.00000890652562570631,
+          "WM": 0.00023973753276119693,
+          "ST": 0.0004119370153879736,
+          "highSeconds": 0.00003718114885269704,
+          "fouls": 0.003197112651264877,
+          "goalsSD": 0.01925644119787611,
+          "goalsQ25": 0.0024999999999999996,
+          "goalsQ50": 0,
+          "goalsQ75": 0.00015624999999999998,
+          "shotsSD": 0.0010561918093573114,
+          "shotsQ25": 0,
+          "shotsQ50": 0,
+          "shotsQ75": 0.000011890606420927464,
+          "foulsSD": 0.001310975310109354,
+          "foulsQ25": 0.0004938271604938271,
+          "foulsQ50": 0.0005668934240362811,
+          "foulsQ75": 0.0005759999999999999,
+          "goals_shotsCorr": 0.005139065823878828,
+          "goals_foulsCorr": 0.000028627147428923618,
+          "shots_foulsCorr": 0.00254177045515115,
+          "penalties": 0.005517909778290399,
+          "crosses": 0.0029849635836792206
+        },
+        "n": 3,
+        "movement": {
+          "meanSpeed": 1.9364265436255446,
+          "speedQ50": 2.161514978362268,
+          "speedQ90": 2.4498820336215856,
+          "speedQ95": 4.0218923843157794,
+          "speedQ99": 6.11625329507989,
+          "above15_5": 0.045050005925477386,
+          "accelQ95": 3.034135540328508,
+          "accelQ99": 4.098077236772255
+        }
+      },
+      "empirical": {
+        "loss": 0.04450994150732843,
+        "moments": {
+          "goals": 3.3333333333333335,
+          "shots": 29.333333333333332,
+          "teamDistance": 109.1048861887578,
+          "passRate": 0.7616951018161805,
+          "WB": 9.701392131667633,
+          "CB": 9.425956107582357,
+          "CM": 10.854475713719765,
+          "WM": 11.27113119603568,
+          "ST": 11.867778714979053,
+          "highSeconds": 278.4150000000214,
+          "fouls": 22.333333333333332,
+          "goalsSD": 1.8856180831641267,
+          "goalsQ25": 2,
+          "goalsQ50": 2,
+          "goalsQ75": 4,
+          "shotsSD": 3.6817870057290873,
+          "shotsQ25": 27,
+          "shotsQ50": 29,
+          "shotsQ75": 31.5,
+          "foulsSD": 3.0912061651652345,
+          "foulsQ25": 21,
+          "foulsQ50": 24,
+          "foulsQ75": 24.5,
+          "goals_shotsCorr": 0.8962581595302715,
+          "goals_foulsCorr": -0.9912407071619305,
+          "shots_foulsCorr": -0.8298312484335948,
+          "penalties": 0.3333333333333333,
+          "crosses": 14.333333333333334
+        },
+        "terms": {
+          "goals": 0.0002728831936268972,
+          "shots": 0.0019791293764501146,
+          "teamDistance": 0.00034950780344546336,
+          "passRate": 0.00029481717296878795,
+          "WB": 0.00008713025117135759,
+          "CB": 0.000022630174546528068,
+          "CM": 0.0000529515547023484,
+          "WM": 0.00003668647629828442,
+          "ST": 0.00044806219398988285,
+          "highSeconds": 0.0009990144561075691,
+          "fouls": 0.00011915229637035087,
+          "goalsSD": 0.00003817125370538844,
+          "goalsQ25": 0,
+          "goalsQ50": 0.001111111111111111,
+          "goalsQ75": 0,
+          "shotsSD": 0.005027765157151945,
+          "shotsQ25": 0.0005165289256198346,
+          "shotsQ50": 0.000256,
+          "shotsQ75": 0.00007431629013079666,
+          "foulsSD": 0.005416353133512722,
+          "foulsQ25": 0.0002777777777777777,
+          "foulsQ50": 0.00020408163265306118,
+          "foulsQ75": 0.000004,
+          "goals_shotsCorr": 0.0056836549999010316,
+          "goals_foulsCorr": 0.012702043836445586,
+          "shots_foulsCorr": 0.006248822068657593,
+          "penalties": 0.00028915160835576054,
+          "crosses": 0.001998198762628239
+        },
+        "n": 3,
+        "movement": {
+          "meanSpeed": 1.9018299273192405,
+          "speedQ50": 2.1326511484706767,
+          "speedQ90": 2.4466897260340943,
+          "speedQ95": 4.260492027265962,
+          "speedQ99": 6.190639263962143,
+          "above15_5": 0.04929308021020825,
+          "accelQ95": 2.8567448706787224,
+          "accelQ99": 4.039566879265514
+        }
+      }
+    }
+  },
+  "release": {
+    "version": "0.7",
+    "default": "0.6.1 heuristic; experimental empirical score disabled by default",
+    "tests": [
+      "exact 90-minute default regression (seed 3101)",
+      "three paired full matches",
+      "mock DOM startup, toggle, playback, step, editor, short-match finish",
+      "empirical deterministic replay and physical-duration independence",
+      "reproduce fitted coefficients"
+    ],
+    "releaseLimits": "Only observed pass receiver choices among recorded passes; no identified perception or pass execution model; no full trajectory calibration. Derived features and summary statistics published with Metrica attribution; no raw tracking files redistributed. Local standalone Node runner syntax checked; same estimation core rerun in tool environment."
+  }
+}
