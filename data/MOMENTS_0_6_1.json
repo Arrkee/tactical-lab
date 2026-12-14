@@ -175,5 +175,109 @@
     2005,
     2006
   ],
-  "note": "No raw player tracking acquired; individual moments inherited. Fixed synthetic teams."
+  "note": "No raw player tracking acquired; individual moments inherited. Fixed synthetic teams.",
+  "candidates": [
+    {
+      "id": "baseline",
+      "tech": {},
+      "cal": {}
+    },
+    {
+      "id": "box-restraint",
+      "tech": {
+        "boxFoulScale": 0.2
+      },
+      "cal": {}
+    },
+    {
+      "id": "box-restraint-pass",
+      "tech": {
+        "boxFoulScale": 0.2,
+        "variety": 0.22,
+        "foulRate": 0.4
+      },
+      "cal": {
+        "passError": 0.07,
+        "decision": 13
+      }
+    },
+    {
+      "id": "box-restraint-shot",
+      "tech": {
+        "boxFoulScale": 0.2,
+        "variety": 0.28,
+        "foulRate": 0.4
+      },
+      "cal": {
+        "shotSpread": 2.55,
+        "shotBias": 0.08,
+        "decision": 11
+      }
+    },
+    {
+      "id": "box-restraint-movement",
+      "tech": {
+        "boxFoulScale": 0.15,
+        "variety": 0.3,
+        "foulRate": 0.42
+      },
+      "cal": {
+        "cruise": 0.27,
+        "shotBias": 0.085,
+        "passError": 0.07,
+        "decision": 12
+      }
+    },
+    {
+      "id": "box-restraint-conservative",
+      "tech": {
+        "boxFoulScale": 0.12,
+        "variety": 0.22,
+        "foulRate": 0.43
+      },
+      "cal": {
+        "shotSpread": 2.35,
+        "shotBias": 0.09,
+        "passError": 0.09,
+        "decision": 12
+      }
+    }
+  ],
+  "benchmark": [
+    {
+      "label": "0.6",
+      "ms": 1030,
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "label": "optimized",
+      "ms": 950,
+      "score": [
+        0,
+        0
+      ]
+    }
+  ],
+  "searchProtocol": {
+    "screenSeeds": [
+      1001,
+      1002,
+      1003
+    ],
+    "finalSeeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006
+    ],
+    "finalists": 2,
+    "keepBaseline": true,
+    "selection": "Minimize expanded diagonal weighted moment loss on training seeds only; compare selected and baseline on six disjoint validation seeds. If validation worse, keep prior engine default.",
+    "notes": "Screening with 3 seeds yields noisy distribution estimates. Full-scale runner supports larger counts."
+  }
 }
