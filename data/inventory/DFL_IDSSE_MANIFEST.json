@@ -1,0 +1,153 @@
+{
+  "source": "DFL IDSSE; Bassek et al. 2025; CC BY 4.0",
+  "revision": "main (observed file listing, not pinned commit)",
+  "files": [
+    {
+      "id": "J03WMX",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000001_DFL-MAT-J03WMX.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000001_DFL-MAT-J03WMX.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WMX",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000001_DFL-MAT-J03WMX.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000001_DFL-MAT-J03WMX.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WMX",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000001_DFL-MAT-J03WMX.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000001_DFL-MAT-J03WMX.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WN1",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000001_DFL-MAT-J03WN1.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000001_DFL-MAT-J03WN1.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WN1",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000001_DFL-MAT-J03WN1.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000001_DFL-MAT-J03WN1.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WN1",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000001_DFL-MAT-J03WN1.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000001_DFL-MAT-J03WN1.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WOH",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WOH.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WOH.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WOH",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WOH.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WOH.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WOH",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WOH.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WOH.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WOY",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WOY.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WOY.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WOY",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WOY.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WOY.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WOY",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WOY.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WOY.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WPY",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WPY.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WPY.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WPY",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WPY.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WPY.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WPY",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WPY.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WPY.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WQQ",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WQQ.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WQQ.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WQQ",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WQQ.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WQQ.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WQQ",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WQQ.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WQQ.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WR9",
+      "kind": "meta",
+      "filename": "DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WR9.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_02_01_matchinformation_DFL-COM-000002_DFL-MAT-J03WR9.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WR9",
+      "kind": "event",
+      "filename": "DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WR9.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_03_02_events_raw_DFL-COM-000002_DFL-MAT-J03WR9.xml",
+      "status": "listed_not_downloaded"
+    },
+    {
+      "id": "J03WR9",
+      "kind": "tracking",
+      "filename": "DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WR9.xml",
+      "url": "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/DFL_04_03_positions_raw_observed_DFL-COM-000002_DFL-MAT-J03WR9.xml",
+      "status": "listed_not_downloaded"
+    }
+  ]
+}
