@@ -1,0 +1,94 @@
+{
+  "source": "Metrica Sports",
+  "url": "https://github.com/metrica-sports/sample-data/tree/master/data/Sample_Game_3",
+  "metadataSha": "74b55a80f6aeeb8f8df7fd26e4b3a94e2cc1738d",
+  "eventsSha": "992b4cb502f0b0bc1244174f014f3f7ecb6d38ef",
+  "events": 3620,
+  "eventTypes": {
+    "SET PIECE": 90,
+    "PASS": 1121,
+    "CARRY": 1395,
+    "BALL OUT": 64,
+    "BALL LOST": 288,
+    "RECOVERY": 294,
+    "CHALLENGE": 335,
+    "FAULT RECEIVED": 12,
+    "SHOT": 20,
+    "CARD": 1
+  },
+  "windows": [
+    {
+      "first": 2501,
+      "last": 5500,
+      "rows": 3000,
+      "bad": 0,
+      "positions": 66000,
+      "ball": 1415,
+      "minPlayers": 22,
+      "maxPlayers": 22,
+      "sha": "7062b7ceaa44d53345a4625b8f447efc74895b1d"
+    },
+    {
+      "first": 25001,
+      "last": 28000,
+      "rows": 3000,
+      "bad": 0,
+      "positions": 66000,
+      "ball": 2310,
+      "minPlayers": 22,
+      "maxPlayers": 22,
+      "sha": "7062b7ceaa44d53345a4625b8f447efc74895b1d"
+    },
+    {
+      "first": 50001,
+      "last": 53000,
+      "rows": 3000,
+      "bad": 0,
+      "positions": 66000,
+      "ball": 2185,
+      "minPlayers": 22,
+      "maxPlayers": 22,
+      "sha": "7062b7ceaa44d53345a4625b8f447efc74895b1d"
+    },
+    {
+      "first": 75001,
+      "last": 78000,
+      "rows": 3000,
+      "bad": 0,
+      "positions": 66000,
+      "ball": 2473,
+      "minPlayers": 22,
+      "maxPlayers": 22,
+      "sha": "7062b7ceaa44d53345a4625b8f447efc74895b1d"
+    },
+    {
+      "first": 100001,
+      "last": 103000,
+      "rows": 3000,
+      "bad": 0,
+      "positions": 66000,
+      "ball": 1321,
+      "minPlayers": 22,
+      "maxPlayers": 22,
+      "sha": "7062b7ceaa44d53345a4625b8f447efc74895b1d"
+    },
+    {
+      "first": 125001,
+      "last": 128000,
+      "rows": 3000,
+      "bad": 0,
+      "positions": 66000,
+      "ball": 1599,
+      "minPlayers": 22,
+      "maxPlayers": 22,
+      "sha": "7062b7ceaa44d53345a4625b8f447efc74895b1d"
+    }
+  ],
+  "summary": {
+    "frames": 18000,
+    "positions": 396000,
+    "ballFrames": 11303,
+    "bad": 0
+  },
+  "note": "Acquisition and structural audit only. No raw files or identity-level values redistributed, no data normalized or model fitted. Slot identity/substitution semantics must be checked before computing speeds."
+}
