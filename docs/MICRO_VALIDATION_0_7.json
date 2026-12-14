@@ -518,5 +518,99 @@
     "Regularization fixed ex ante at 0.05; no inference on population parameters, no independent players/frames assumption.",
     "Movement uses 0.4s backward differences sampled every 0.4s including dead ball and goalkeepers; speed observations serially correlated. Positive aligned acceleration conditional on speed >1m/s, no identification of physical capacity.",
     "Metrica anonymized matches; competition unspecified. No DFL raw tracking used."
-  ]
+  ],
+  "simulator": {
+    "seeds": [
+      3101,
+      3102,
+      3103
+    ],
+    "pairs": [
+      {
+        "seed": 3101,
+        "standard": {
+          "row": {
+            "seed": 3101,
+            "score": [
+              0,
+              3
+            ],
+            "goals": 3,
+            "shots": 19,
+            "teamDistance": 114.84422715544979,
+            "passes": 1147,
+            "completed": 858,
+            "fouls": 22,
+            "penalties": 0,
+            "crosses": 12,
+            "highSeconds": 298.28500000002606,
+            "WB": 10.312035089670346,
+            "CB": 9.9804208262709,
+            "CM": 11.576879660444643,
+            "WM": 11.93816539144321,
+            "ST": 11.510714749291667
+          },
+          "movement": {
+            "observations": 39298,
+            "meanSpeed": 1.7956258533003557,
+            "speedQ50": 2.118081896751194,
+            "speedQ90": 2.445806490256819,
+            "speedQ95": 3.831628950757547,
+            "speedQ99": 6.137323458836633,
+            "above15_5": 0.0421141024988549,
+            "positiveAlignedAcceleration": {
+              "n": 12326,
+              "q50": 0.004978855205570176,
+              "q90": 2.040978670477881,
+              "q95": 3.111457039393337,
+              "q99": 4.115769392811151
+            }
+          }
+        },
+        "empirical": {
+          "row": {
+            "seed": 3101,
+            "score": [
+              1,
+              1
+            ],
+            "goals": 2,
+            "shots": 29,
+            "teamDistance": 107.73380000737178,
+            "passes": 1202,
+            "completed": 917,
+            "fouls": 25,
+            "penalties": 0,
+            "crosses": 12,
+            "highSeconds": 273.8650000000205,
+            "WB": 9.592335784034805,
+            "CB": 9.292968670920498,
+            "CM": 10.698438162536211,
+            "WM": 11.128532446316063,
+            "ST": 11.753773380418862
+          },
+          "movement": {
+            "observations": 39336,
+            "meanSpeed": 1.8317385658412113,
+            "speedQ50": 2.1074944887927876,
+            "speedQ90": 2.445702804721056,
+            "speedQ95": 4.20295654928449,
+            "speedQ99": 6.230656015151796,
+            "above15_5": 0.0484034980679276,
+            "positiveAlignedAcceleration": {
+              "n": 12576,
+              "q50": 0.028967163209157043,
+              "q90": 1.8109088017192643,
+              "q95": 2.9105897547470274,
+              "q99": 4.055847680613549
+            }
+          }
+        }
+      }
+    ],
+    "notes": [
+      "Same synthetic rosters and seeds; conditional receiver model changes downstream match trajectories, not a causal validation.",
+      "Movement comparison uses six matching 120-second time ranges; finite difference at 0.4s; displacements >12m/s excluded. Slight boundary/filter differences from empirical extraction."
+    ]
+  }
 }
