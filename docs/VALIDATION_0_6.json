@@ -1,0 +1,886 @@
+{
+  "target": {
+    "goals": 3.133986928104575,
+    "shots": 25.591503267973856,
+    "teamDistance": 117.03921568627452,
+    "passRate": 0.8265,
+    "WB": 10.389,
+    "CB": 9.755,
+    "CM": 11.445,
+    "WM": 10.807,
+    "ST": 10.319,
+    "highSeconds": 302,
+    "fouls": 20.49673202614379
+  },
+  "weights": {
+    "goals": 0.108,
+    "shots": 0.162,
+    "teamDistance": 0.117,
+    "passRate": 0.108,
+    "WB": 0.030600000000000002,
+    "CB": 0.030600000000000002,
+    "CM": 0.030600000000000002,
+    "WM": 0.030600000000000002,
+    "ST": 0.030600000000000002,
+    "highSeconds": 0.25200000000000006,
+    "fouls": 0.1
+  },
+  "roles": {
+    "WB": [
+      2,
+      5
+    ],
+    "CB": [
+      3,
+      4
+    ],
+    "CM": [
+      6,
+      7,
+      8
+    ],
+    "WM": [
+      9,
+      11
+    ],
+    "ST": [
+      10
+    ]
+  },
+  "train": [
+    42,
+    43,
+    44
+  ],
+  "fits": [
+    {
+      "tech": {
+        "variety": 0.55,
+        "foulRate": 0.13,
+        "duel": 0.65
+      },
+      "patch": {},
+      "loss": 0.07290594610499519,
+      "commonLoss": 0.030419864858666983,
+      "moments": {
+        "goals": 1.6666666666666667,
+        "shots": 24,
+        "teamDistance": 119.78853470557549,
+        "passRate": 0.7634260534288075,
+        "WB": 10.73137893523834,
+        "CB": 10.356029488264424,
+        "CM": 12.084731999676462,
+        "WM": 12.386867337801908,
+        "ST": 12.220144057255572,
+        "highSeconds": 314.7016666666958,
+        "fouls": 6.666666666666667
+      },
+      "rows": [
+        {
+          "seed": 42,
+          "score": [
+            1,
+            0
+          ],
+          "goals": 1,
+          "shots": 23,
+          "teamDistance": 119.86632789464616,
+          "passes": 1219,
+          "completed": 922,
+          "highSeconds": 304.27000000002664,
+          "fouls": 7,
+          "penalties": 2,
+          "loft": 53,
+          "cross": 40,
+          "through": 98,
+          "quick": 149,
+          "duels": 47,
+          "ms": 12603,
+          "WB": 10.795806146292279,
+          "CB": 10.447331991915172,
+          "CM": 12.066871684042324,
+          "WM": 12.319053772250646,
+          "ST": 12.100375686612294
+        },
+        {
+          "seed": 43,
+          "score": [
+            1,
+            2
+          ],
+          "goals": 3,
+          "shots": 25,
+          "teamDistance": 120.42370529741508,
+          "passes": 1223,
+          "completed": 932,
+          "highSeconds": 320.67500000003054,
+          "fouls": 5,
+          "penalties": 0,
+          "loft": 57,
+          "cross": 36,
+          "through": 99,
+          "quick": 161,
+          "duels": 35,
+          "ms": 12835,
+          "WB": 10.765693416550189,
+          "CB": 10.401685449046322,
+          "CM": 12.155424788815015,
+          "WM": 12.417457608708144,
+          "ST": 12.379691941618784
+        },
+        {
+          "seed": 44,
+          "score": [
+            0,
+            1
+          ],
+          "goals": 1,
+          "shots": 24,
+          "teamDistance": 119.0755709246652,
+          "passes": 1189,
+          "completed": 918,
+          "highSeconds": 319.1600000000302,
+          "fouls": 8,
+          "penalties": 0,
+          "loft": 45,
+          "cross": 40,
+          "through": 85,
+          "quick": 140,
+          "duels": 49,
+          "ms": 11735,
+          "WB": 10.632637242872548,
+          "CB": 10.219071023831775,
+          "CM": 12.03189952617205,
+          "WM": 12.424090632446937,
+          "ST": 12.180364543535635
+        }
+      ]
+    },
+    {
+      "tech": {
+        "variety": 0.35,
+        "foulRate": 0.25,
+        "duel": 0.65
+      },
+      "patch": {
+        "passError": 0.1
+      },
+      "loss": 0.04582987561588604,
+      "commonLoss": 0.02871449509347605,
+      "moments": {
+        "goals": 1.6666666666666667,
+        "shots": 24.333333333333332,
+        "teamDistance": 117.77343557254005,
+        "passRate": 0.7722469410456061,
+        "WB": 10.566140637343993,
+        "CB": 10.203387364549014,
+        "CM": 11.904722575214427,
+        "WM": 12.066565416886808,
+        "ST": 11.952561619636336,
+        "highSeconds": 302.77333333335946,
+        "fouls": 11.333333333333334
+      },
+      "rows": [
+        {
+          "seed": 42,
+          "score": [
+            0,
+            2
+          ],
+          "goals": 2,
+          "shots": 26,
+          "teamDistance": 117.77506987481236,
+          "passes": 1193,
+          "completed": 939,
+          "highSeconds": 307.6050000000272,
+          "fouls": 9,
+          "penalties": 0,
+          "loft": 33,
+          "cross": 27,
+          "through": 48,
+          "quick": 149,
+          "duels": 35,
+          "ms": 12032,
+          "WB": 10.533231937557431,
+          "CB": 10.17712251004055,
+          "CM": 11.912735986134997,
+          "WM": 12.14861995228361,
+          "ST": 11.840577928488115
+        },
+        {
+          "seed": 43,
+          "score": [
+            0,
+            1
+          ],
+          "goals": 1,
+          "shots": 18,
+          "teamDistance": 117.9768660684574,
+          "passes": 1215,
+          "completed": 933,
+          "highSeconds": 299.6850000000253,
+          "fouls": 11,
+          "penalties": 0,
+          "loft": 39,
+          "cross": 30,
+          "through": 49,
+          "quick": 154,
+          "duels": 49,
+          "ms": 11527,
+          "WB": 10.611524147994208,
+          "CB": 10.242831730881077,
+          "CM": 11.937757254749137,
+          "WM": 12.001768289158331,
+          "ST": 11.993613233478113
+        },
+        {
+          "seed": 44,
+          "score": [
+            0,
+            2
+          ],
+          "goals": 2,
+          "shots": 29,
+          "teamDistance": 117.56837077435038,
+          "passes": 1188,
+          "completed": 905,
+          "highSeconds": 301.03000000002595,
+          "fouls": 14,
+          "penalties": 2,
+          "loft": 31,
+          "cross": 27,
+          "through": 71,
+          "quick": 138,
+          "duels": 45,
+          "ms": 11837,
+          "WB": 10.55366582648034,
+          "CB": 10.190207852725413,
+          "CM": 11.863674484759143,
+          "WM": 12.049308009218482,
+          "ST": 12.02349369694278
+        }
+      ]
+    },
+    {
+      "tech": {
+        "variety": 0.28,
+        "foulRate": 0.38,
+        "duel": 0.65
+      },
+      "patch": {
+        "passError": 0.1,
+        "shotSpread": 2.2,
+        "shotBias": 0.105
+      },
+      "loss": 0.006514628411293662,
+      "commonLoss": 0.006645992393888465,
+      "moments": {
+        "goals": 3.6666666666666665,
+        "shots": 27.666666666666668,
+        "teamDistance": 114.26186618183164,
+        "passRate": 0.7579342181188691,
+        "WB": 10.282956038593113,
+        "CB": 9.953553452923398,
+        "CM": 11.518297190246509,
+        "WM": 11.745507232948805,
+        "ST": 11.54747713360669,
+        "highSeconds": 291.48666666669095,
+        "fouls": 19
+      },
+      "rows": [
+        {
+          "seed": 42,
+          "score": [
+            2,
+            2
+          ],
+          "goals": 4,
+          "shots": 39,
+          "teamDistance": 113.52161594615517,
+          "passes": 1139,
+          "completed": 881,
+          "highSeconds": 296.1050000000252,
+          "fouls": 16,
+          "penalties": 2,
+          "loft": 27,
+          "cross": 10,
+          "through": 42,
+          "quick": 145,
+          "duels": 34,
+          "ms": 11462,
+          "WB": 10.157665924645883,
+          "CB": 9.857310712983308,
+          "CM": 11.377816095816163,
+          "WM": 11.77397443350918,
+          "ST": 11.579689169168654
+        },
+        {
+          "seed": 43,
+          "score": [
+            0,
+            1
+          ],
+          "goals": 1,
+          "shots": 18,
+          "teamDistance": 115.47678364087878,
+          "passes": 1167,
+          "completed": 873,
+          "highSeconds": 292.31000000002507,
+          "fouls": 20,
+          "penalties": 2,
+          "loft": 20,
+          "cross": 19,
+          "through": 54,
+          "quick": 139,
+          "duels": 39,
+          "ms": 11551,
+          "WB": 10.4088507721943,
+          "CB": 10.069118720163607,
+          "CM": 11.672815895285236,
+          "WM": 11.864720691628753,
+          "ST": 11.615834125033482
+        },
+        {
+          "seed": 44,
+          "score": [
+            2,
+            4
+          ],
+          "goals": 6,
+          "shots": 26,
+          "teamDistance": 113.78719895846096,
+          "passes": 1160,
+          "completed": 873,
+          "highSeconds": 286.0450000000226,
+          "fouls": 21,
+          "penalties": 1,
+          "loft": 19,
+          "cross": 20,
+          "through": 73,
+          "quick": 138,
+          "duels": 40,
+          "ms": 11345,
+          "WB": 10.282351418939157,
+          "CB": 9.934230925623279,
+          "CM": 11.504259579638132,
+          "WM": 11.597826573708485,
+          "ST": 11.446908106617938
+        }
+      ]
+    }
+  ],
+  "baseline05": {
+    "coord": {
+      "run": 0.35,
+      "screen": 0.4,
+      "relay": 0.15
+    },
+    "patch": {
+      "shotBias": 0.08,
+      "passError": 0.12,
+      "shotSpread": 2.45
+    },
+    "loss": 0.006719996796113527,
+    "moments": {
+      "goals": 2.6666666666666665,
+      "shots": 26.333333333333332,
+      "teamDistance": 121.61523793488543,
+      "passRate": 0.7752871952927991,
+      "WB": 10.938134006027084,
+      "CB": 10.57461078036937,
+      "CM": 12.233282342571933,
+      "WM": 12.541028512839077,
+      "ST": 12.4219830337031,
+      "highSeconds": 314.20500000002903
+    },
+    "rows": [
+      {
+        "seed": 42,
+        "score": [
+          0,
+          2
+        ],
+        "goals": 2,
+        "shots": 24,
+        "teamDistance": 121.63864700050813,
+        "passes": 1195,
+        "completed": 923,
+        "highSeconds": 316.1750000000293,
+        "peak": 27.17284566132442,
+        "coord": [
+          {
+            "lineBreaks": 209,
+            "relayChains": 174,
+            "forwardPasses": 310,
+            "screenSamples": 0,
+            "runSamples": 0,
+            "pocketSamples": 6887,
+            "overloadSamples": 8
+          },
+          {
+            "lineBreaks": 220,
+            "relayChains": 180,
+            "forwardPasses": 300,
+            "screenSamples": 0,
+            "runSamples": 1,
+            "pocketSamples": 7173,
+            "overloadSamples": 12
+          }
+        ],
+        "ms": 11359,
+        "WB": 10.92448226166759,
+        "CB": 10.56013123602909,
+        "CM": 12.26905279125232,
+        "WM": 12.565637928588817,
+        "ST": 12.339471979859496
+      },
+      {
+        "seed": 43,
+        "score": [
+          1,
+          4
+        ],
+        "goals": 5,
+        "shots": 29,
+        "teamDistance": 121.33672125772094,
+        "passes": 1186,
+        "completed": 917,
+        "highSeconds": 309.72500000002884,
+        "peak": 27.73287973485726,
+        "coord": [
+          {
+            "lineBreaks": 218,
+            "relayChains": 179,
+            "forwardPasses": 303,
+            "screenSamples": 0,
+            "runSamples": 1,
+            "pocketSamples": 6714,
+            "overloadSamples": 8
+          },
+          {
+            "lineBreaks": 215,
+            "relayChains": 185,
+            "forwardPasses": 297,
+            "screenSamples": 0,
+            "runSamples": 4,
+            "pocketSamples": 7448,
+            "overloadSamples": 6
+          }
+        ],
+        "ms": 11090,
+        "WB": 10.928740981438128,
+        "CB": 10.572573694885715,
+        "CM": 12.166927945180493,
+        "WM": 12.503243539647162,
+        "ST": 12.458279654140835
+      },
+      {
+        "seed": 44,
+        "score": [
+          1,
+          0
+        ],
+        "goals": 1,
+        "shots": 26,
+        "teamDistance": 121.8703455464272,
+        "passes": 1188,
+        "completed": 927,
+        "highSeconds": 316.715000000029,
+        "peak": 27.296415583593006,
+        "coord": [
+          {
+            "lineBreaks": 220,
+            "relayChains": 195,
+            "forwardPasses": 316,
+            "screenSamples": 0,
+            "runSamples": 0,
+            "pocketSamples": 7143,
+            "overloadSamples": 10
+          },
+          {
+            "lineBreaks": 221,
+            "relayChains": 189,
+            "forwardPasses": 310,
+            "screenSamples": 0,
+            "runSamples": 4,
+            "pocketSamples": 6910,
+            "overloadSamples": 7
+          }
+        ],
+        "ms": 10653,
+        "WB": 10.961178774975535,
+        "CB": 10.591127410193307,
+        "CM": 12.263866291282982,
+        "WM": 12.554204070281251,
+        "ST": 12.468197467108967
+      }
+    ]
+  },
+  "baselineHoldout05": {
+    "loss": 0.011923651596340408,
+    "moments": {
+      "goals": 2.3333333333333335,
+      "shots": 25,
+      "teamDistance": 121.39651782007583,
+      "passRate": 0.7738665164742325,
+      "WB": 10.878352942272317,
+      "CB": 10.527370632149761,
+      "CM": 12.2303484841131,
+      "WM": 12.53486891053411,
+      "ST": 12.432475859884114,
+      "highSeconds": 315.7983333333625
+    },
+    "rows": [
+      {
+        "seed": 705,
+        "score": [
+          1,
+          2
+        ],
+        "goals": 3,
+        "shots": 28,
+        "teamDistance": 121.9336521833257,
+        "passes": 1202,
+        "completed": 924,
+        "highSeconds": 314.130000000029,
+        "peak": 27.486447516465255,
+        "coord": [
+          {
+            "lineBreaks": 211,
+            "relayChains": 177,
+            "forwardPasses": 300,
+            "screenSamples": 0,
+            "runSamples": 0,
+            "pocketSamples": 7103,
+            "overloadSamples": 9
+          },
+          {
+            "lineBreaks": 213,
+            "relayChains": 196,
+            "forwardPasses": 322,
+            "screenSamples": 0,
+            "runSamples": 4,
+            "pocketSamples": 7122,
+            "overloadSamples": 9
+          }
+        ],
+        "ms": 11185,
+        "WB": 10.947119705084004,
+        "CB": 10.608181589108876,
+        "CM": 12.294333403133596,
+        "WM": 12.520346794502755,
+        "ST": 12.528179828326167
+      },
+      {
+        "seed": 706,
+        "score": [
+          2,
+          1
+        ],
+        "goals": 3,
+        "shots": 21,
+        "teamDistance": 119.93525393001488,
+        "passes": 1155,
+        "completed": 894,
+        "highSeconds": 321.9300000000302,
+        "peak": 27.23152071462531,
+        "coord": [
+          {
+            "lineBreaks": 214,
+            "relayChains": 185,
+            "forwardPasses": 294,
+            "screenSamples": 0,
+            "runSamples": 5,
+            "pocketSamples": 6258,
+            "overloadSamples": 10
+          },
+          {
+            "lineBreaks": 213,
+            "relayChains": 177,
+            "forwardPasses": 292,
+            "screenSamples": 0,
+            "runSamples": 1,
+            "pocketSamples": 6627,
+            "overloadSamples": 8
+          }
+        ],
+        "ms": 11310,
+        "WB": 10.681345456865591,
+        "CB": 10.307480403103918,
+        "CM": 12.123578109369694,
+        "WM": 12.466412239109752,
+        "ST": 12.262168802249706
+      },
+      {
+        "seed": 707,
+        "score": [
+          0,
+          1
+        ],
+        "goals": 1,
+        "shots": 26,
+        "teamDistance": 122.32064734688693,
+        "passes": 1194,
+        "completed": 930,
+        "highSeconds": 311.3350000000283,
+        "peak": 27.422426126735523,
+        "coord": [
+          {
+            "lineBreaks": 216,
+            "relayChains": 195,
+            "forwardPasses": 304,
+            "screenSamples": 0,
+            "runSamples": 8,
+            "pocketSamples": 6883,
+            "overloadSamples": 13
+          },
+          {
+            "lineBreaks": 230,
+            "relayChains": 185,
+            "forwardPasses": 328,
+            "screenSamples": 0,
+            "runSamples": 10,
+            "pocketSamples": 7478,
+            "overloadSamples": 13
+          }
+        ],
+        "ms": 10910,
+        "WB": 11.006593664867356,
+        "CB": 10.666449904236488,
+        "CM": 12.273133939836004,
+        "WM": 12.617847697989824,
+        "ST": 12.507078949076472
+      }
+    ]
+  },
+  "sources": {
+    "fouls": "https://www.bundesliga.com/en/bundesliga/news/trends-season-2024-2025-goals-galore-super-subs-harry-kane-32336",
+    "rules": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+    "crosses": "https://www.bundesliga.com/en/bundesliga/stats/clubs/crosses/2024-2025"
+  },
+  "selected": {
+    "tech": {
+      "variety": 0.28,
+      "foulRate": 0.38,
+      "duel": 0.65
+    },
+    "patch": {
+      "passError": 0.1,
+      "shotSpread": 2.2,
+      "shotBias": 0.105
+    },
+    "loss": 0.006514628411293662,
+    "commonLoss": 0.006645992393888465,
+    "moments": {
+      "goals": 3.6666666666666665,
+      "shots": 27.666666666666668,
+      "teamDistance": 114.26186618183164,
+      "passRate": 0.7579342181188691,
+      "WB": 10.282956038593113,
+      "CB": 9.953553452923398,
+      "CM": 11.518297190246509,
+      "WM": 11.745507232948805,
+      "ST": 11.54747713360669,
+      "highSeconds": 291.48666666669095,
+      "fouls": 19
+    },
+    "rows": [
+      {
+        "seed": 42,
+        "score": [
+          2,
+          2
+        ],
+        "goals": 4,
+        "shots": 39,
+        "teamDistance": 113.52161594615517,
+        "passes": 1139,
+        "completed": 881,
+        "highSeconds": 296.1050000000252,
+        "fouls": 16,
+        "penalties": 2,
+        "loft": 27,
+        "cross": 10,
+        "through": 42,
+        "quick": 145,
+        "duels": 34,
+        "ms": 11462,
+        "WB": 10.157665924645883,
+        "CB": 9.857310712983308,
+        "CM": 11.377816095816163,
+        "WM": 11.77397443350918,
+        "ST": 11.579689169168654
+      },
+      {
+        "seed": 43,
+        "score": [
+          0,
+          1
+        ],
+        "goals": 1,
+        "shots": 18,
+        "teamDistance": 115.47678364087878,
+        "passes": 1167,
+        "completed": 873,
+        "highSeconds": 292.31000000002507,
+        "fouls": 20,
+        "penalties": 2,
+        "loft": 20,
+        "cross": 19,
+        "through": 54,
+        "quick": 139,
+        "duels": 39,
+        "ms": 11551,
+        "WB": 10.4088507721943,
+        "CB": 10.069118720163607,
+        "CM": 11.672815895285236,
+        "WM": 11.864720691628753,
+        "ST": 11.615834125033482
+      },
+      {
+        "seed": 44,
+        "score": [
+          2,
+          4
+        ],
+        "goals": 6,
+        "shots": 26,
+        "teamDistance": 113.78719895846096,
+        "passes": 1160,
+        "completed": 873,
+        "highSeconds": 286.0450000000226,
+        "fouls": 21,
+        "penalties": 1,
+        "loft": 19,
+        "cross": 20,
+        "through": 73,
+        "quick": 138,
+        "duels": 40,
+        "ms": 11345,
+        "WB": 10.282351418939157,
+        "CB": 9.934230925623279,
+        "CM": 11.504259579638132,
+        "WM": 11.597826573708485,
+        "ST": 11.446908106617938
+      }
+    ]
+  },
+  "diagnosticTargets": {
+    "crossesOpenPlay": 18.833333333333332,
+    "penalties": 0.27124183006535946,
+    "penaltyConversion": 0.6987951807228916
+  },
+  "holdoutSeeds": [
+    705,
+    706,
+    707
+  ],
+  "holdout": {
+    "tech": {
+      "variety": 0.28,
+      "foulRate": 0.38,
+      "duel": 0.65
+    },
+    "patch": {
+      "passError": 0.1,
+      "shotSpread": 2.2,
+      "shotBias": 0.105
+    },
+    "loss": 0.01539515908225147,
+    "commonLoss": 0.017098094798572713,
+    "moments": {
+      "goals": 4,
+      "shots": 30.333333333333332,
+      "teamDistance": 113.69981999573332,
+      "passRate": 0.7609713282621416,
+      "WB": 10.20194551684556,
+      "CB": 9.85686755988227,
+      "CM": 11.458226815026142,
+      "WM": 11.782859989327955,
+      "ST": 11.57232835682697,
+      "highSeconds": 296.2466666666929,
+      "fouls": 20.666666666666668
+    },
+    "rows": [
+      {
+        "seed": 705,
+        "score": [
+          0,
+          3
+        ],
+        "goals": 3,
+        "shots": 26,
+        "teamDistance": 114.2618663573164,
+        "passes": 1150,
+        "completed": 871,
+        "highSeconds": 303.38500000002733,
+        "fouls": 22,
+        "penalties": 1,
+        "loft": 31,
+        "cross": 17,
+        "through": 47,
+        "quick": 133,
+        "duels": 37,
+        "ms": 11509,
+        "WB": 10.213885430666606,
+        "CB": 9.875359357401344,
+        "CM": 11.491235860154596,
+        "WM": 11.918013852916223,
+        "ST": 11.699996092244772
+      },
+      {
+        "seed": 706,
+        "score": [
+          2,
+          3
+        ],
+        "goals": 5,
+        "shots": 22,
+        "teamDistance": 116.24238108938233,
+        "passes": 1178,
+        "completed": 876,
+        "highSeconds": 298.2000000000274,
+        "fouls": 15,
+        "penalties": 1,
+        "loft": 24,
+        "cross": 18,
+        "through": 44,
+        "quick": 132,
+        "duels": 34,
+        "ms": 11815,
+        "WB": 10.462019057118399,
+        "CB": 10.103250573459961,
+        "CM": 11.737036237808725,
+        "WM": 11.988317285475784,
+        "ST": 11.773786158711811
+      },
+      {
+        "seed": 707,
+        "score": [
+          1,
+          3
+        ],
+        "goals": 4,
+        "shots": 43,
+        "teamDistance": 110.59521254050124,
+        "passes": 1090,
+        "completed": 854,
+        "highSeconds": 287.15500000002396,
+        "fouls": 25,
+        "penalties": 2,
+        "loft": 26,
+        "cross": 19,
+        "through": 49,
+        "quick": 126,
+        "duels": 44,
+        "ms": 11086,
+        "WB": 9.929932062751677,
+        "CB": 9.59199274878551,
+        "CM": 11.146408347115102,
+        "WM": 11.442248829591858,
+        "ST": 11.24320281952433
+      }
+    ]
+  },
+  "releaseNote": "0.6 experimental. Three candidates on 3 training seeds and selected model on 3 reused common comparison seeds: 12 new 90-minute runs. Common 10-moment validation loss 0.017098 vs 0.011924 in 0.5. Expanded 11-moment objective adds foul count with weight 0.10; old weights scaled by 0.9. No empirical holdout or raw tracking. New metrics: diagnostic crosses (model includes some restart passes, so not definition-identical to open play), penalties (small sample; excessive), quick passes within 0.8 physical seconds, not literal one-touch. Technical subtype selection is conditional on a chosen receiver rather than jointly optimizing all trajectory options. Loft/cross have approximate ballistic flights, no calibrated heading or aerial duel mechanics. Duel probability uses relative motion, body orientation, strength and tackle/control; not full collision physics. Foul probabilities provisional, no cards, advantage, handball, injuries, full free-kick wall or full penalty rules. Position swapping not implemented. Press direction is a small target offset, not proven forcing behavior. TECH.duel field constant and unused, not an estimated parameter. UI-only hierarchy inputs and wording changes after benchmark. Baseline 0.5 retained. No large-scale search or distribution fitting."
+}
