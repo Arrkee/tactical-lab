@@ -372,5 +372,298 @@
         }
       ]
     }
+  ],
+  "selected": {
+    "model": "0.4",
+    "spatial": 0.45,
+    "patch": {},
+    "loss": 0.011678002161798366,
+    "moments": {
+      "goals": 3.3333333333333335,
+      "shots": 20.333333333333332,
+      "teamDistance": 120.765092801572,
+      "passRate": 0.7687113111986493,
+      "WB": 10.834887115581488,
+      "CB": 10.489547198423638,
+      "CM": 12.187000625932603,
+      "WM": 12.424437048119316,
+      "ST": 12.339739866059327,
+      "highSeconds": 313.5766666666957
+    },
+    "rows": [
+      {
+        "seed": 42,
+        "score": [
+          6,
+          0
+        ],
+        "goals": 6,
+        "shots": 27,
+        "teamDistance": 119.32216140897118,
+        "passes": 1170,
+        "completed": 902,
+        "highSeconds": 310.6300000000287,
+        "peak": 27.269694296596025,
+        "ms": 8803,
+        "WB": 10.707731830758945,
+        "CB": 10.335885023514363,
+        "CM": 12.022220690090776,
+        "WM": 12.350822884582165,
+        "ST": 12.174593747179173
+      },
+      {
+        "seed": 43,
+        "score": [
+          0,
+          3
+        ],
+        "goals": 3,
+        "shots": 22,
+        "teamDistance": 119.88875507754533,
+        "passes": 1185,
+        "completed": 913,
+        "highSeconds": 307.84500000002754,
+        "peak": 27.412080397893003,
+        "ms": 8535,
+        "WB": 10.765236476171491,
+        "CB": 10.431255790088304,
+        "CM": 12.112865764861827,
+        "WM": 12.306579522557863,
+        "ST": 12.222363622996028
+      },
+      {
+        "seed": 44,
+        "score": [
+          1,
+          0
+        ],
+        "goals": 1,
+        "shots": 12,
+        "teamDistance": 123.08436191819948,
+        "passes": 1199,
+        "completed": 917,
+        "highSeconds": 322.25500000003086,
+        "peak": 26.13450018547288,
+        "ms": 8594,
+        "WB": 11.031693039814028,
+        "CB": 10.70150078166825,
+        "CM": 12.425915422845202,
+        "WM": 12.615908737217925,
+        "ST": 12.622262228002779
+      }
+    ]
+  },
+  "holdoutSeeds": [
+    705,
+    706,
+    707
+  ],
+  "holdout": [
+    {
+      "model": "0.3.3",
+      "loss": 0.01166041694833423,
+      "moments": {
+        "goals": 2.6666666666666665,
+        "shots": 21,
+        "teamDistance": 120.36948281910269,
+        "passRate": 0.7680776014109347,
+        "WB": 10.714784643110454,
+        "CB": 10.34525548023443,
+        "CM": 12.19712839346144,
+        "WM": 12.640035498027038,
+        "ST": 11.978678533058634,
+        "highSeconds": 312.3800000000301
+      },
+      "rows": [
+        {
+          "seed": 705,
+          "score": [
+            1,
+            3
+          ],
+          "goals": 4,
+          "shots": 21,
+          "teamDistance": 121.13548032939443,
+          "passes": 1146,
+          "completed": 869,
+          "highSeconds": 315.9400000000313,
+          "peak": 26.598678482271083,
+          "ms": 5800,
+          "WB": 10.796780388926571,
+          "CB": 10.418083594807504,
+          "CM": 12.234134868584196,
+          "WM": 12.760328285068814,
+          "ST": 12.048287783803868
+        },
+        {
+          "seed": 706,
+          "score": [
+            3,
+            0
+          ],
+          "goals": 3,
+          "shots": 28,
+          "teamDistance": 120.01119495069128,
+          "passes": 1118,
+          "completed": 871,
+          "highSeconds": 310.28000000002936,
+          "peak": 26.94675475911426,
+          "ms": 6001,
+          "WB": 10.686463696677485,
+          "CB": 10.324604851529289,
+          "CM": 12.144428817568043,
+          "WM": 12.564671607638875,
+          "ST": 12.01939213145993
+        },
+        {
+          "seed": 707,
+          "score": [
+            0,
+            1
+          ],
+          "goals": 1,
+          "shots": 14,
+          "teamDistance": 119.96177317722234,
+          "passes": 1138,
+          "completed": 873,
+          "highSeconds": 310.92000000002963,
+          "peak": 26.34161929500049,
+          "ms": 5899,
+          "WB": 10.661109843727303,
+          "CB": 10.293077994366497,
+          "CM": 12.212821494232085,
+          "WM": 12.595106601373427,
+          "ST": 11.868355683912105
+        }
+      ],
+      "distributions": {
+        "goals": {
+          "min": 1,
+          "max": 4,
+          "sd": 1.5275252316519465
+        },
+        "shots": {
+          "min": 14,
+          "max": 28,
+          "sd": 7
+        },
+        "teamDistance": {
+          "min": 119.96177317722234,
+          "max": 121.13548032939443,
+          "sd": 0.6638333881728663
+        },
+        "highSeconds": {
+          "min": 310.28000000002936,
+          "max": 315.9400000000313,
+          "sd": 3.0996128790554756
+        }
+      }
+    },
+    {
+      "model": "0.4",
+      "spatial": 0.45,
+      "loss": 0.02091452930393265,
+      "moments": {
+        "goals": 2,
+        "shots": 24,
+        "teamDistance": 121.68261431264408,
+        "passRate": 0.7695578231292517,
+        "WB": 10.904669579177645,
+        "CB": 10.549359144859713,
+        "CM": 12.259452361905828,
+        "WM": 12.608005076818614,
+        "ST": 12.390656576256239,
+        "highSeconds": 319.4716666666968
+      },
+      "rows": [
+        {
+          "seed": 705,
+          "score": [
+            0,
+            3
+          ],
+          "goals": 3,
+          "shots": 23,
+          "teamDistance": 121.48800239267814,
+          "passes": 1186,
+          "completed": 917,
+          "highSeconds": 313.82000000002955,
+          "peak": 26.92867907077628,
+          "ms": 8419,
+          "WB": 10.899329226690828,
+          "CB": 10.558970750183374,
+          "CM": 12.2823063050933,
+          "WM": 12.486130077166171,
+          "ST": 12.364301214332038
+        },
+        {
+          "seed": 706,
+          "score": [
+            0,
+            2
+          ],
+          "goals": 2,
+          "shots": 29,
+          "teamDistance": 121.07195034022183,
+          "passes": 1156,
+          "completed": 890,
+          "highSeconds": 323.1850000000306,
+          "peak": 27.12485544979677,
+          "ms": 8567,
+          "WB": 10.846055142118157,
+          "CB": 10.480797330859488,
+          "CM": 12.152619244776844,
+          "WM": 12.675856451296756,
+          "ST": 12.26303580223448
+        },
+        {
+          "seed": 707,
+          "score": [
+            1,
+            0
+          ],
+          "goals": 1,
+          "shots": 20,
+          "teamDistance": 122.48789020503223,
+          "passes": 1186,
+          "completed": 908,
+          "highSeconds": 321.41000000003027,
+          "peak": 27.290012293455476,
+          "ms": 8342,
+          "WB": 10.968624368723955,
+          "CB": 10.608309353536274,
+          "CM": 12.343431535847335,
+          "WM": 12.662028701992917,
+          "ST": 12.544632712202198
+        }
+      ],
+      "distributions": {
+        "goals": {
+          "min": 1,
+          "max": 3,
+          "sd": 1
+        },
+        "shots": {
+          "min": 20,
+          "max": 29,
+          "sd": 4.58257569495584
+        },
+        "teamDistance": {
+          "min": 121.07195034022183,
+          "max": 122.48789020503223,
+          "sd": 0.7277546116201806
+        },
+        "highSeconds": {
+          "min": 313.82000000002955,
+          "max": 323.1850000000306,
+          "sd": 4.974299783219599
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Search: 3 new structural candidates, 3 training seeds each; selected solely among 0.4 candidates by normalized squared moment loss. Baseline is 0.3.3, which retains the 0.3.2 calibration. These are simulation seed checks, not real-match external validation.",
+    "Targets and weights inherited from CALIBRATION_0_3_2.json. Role mapping and metric-definition differences remain. No raw tracking data fit. Distributions are diagnostics only; no empirical variance or quantile targets available.",
+    "Sources for arrival-based spatial modeling: Spearman et al. (2017), Physics-Based Modeling of Pass Probabilities in Soccer; Fernández & Bornn (2018), Wide Open Spaces. The implemented safety index is heuristic, not a calibrated probability. On-ball choices use perceived player memory; off-ball support and defensive coordination still use full positional state."
   ]
 }
