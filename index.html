@@ -26,7 +26,7 @@ const TacticalLab = (() => {
   const CAL=/*CAL_START*/{"speed":1.13,"cruise":0.26,"chase":0.9,"burst":0.65,"burstDist":15,"shotRange":30,"shotBias":0.105,"shotSpread":2.2,"passError":0.1,"passBias":0.1,"decision":12}/*CAL_END*/;
   const SPATIAL=/*SPATIAL_START*/0.45/*SPATIAL_END*/;
   const COORD=/*COORD_START*/{"run":0.35,"screen":0.4,"relay":0.15}/*COORD_END*/;
-  const TECH=/*TECH_START*/{"variety":0.28,"foulRate":0.38,"duel":0.65}/*TECH_END*/;
+  const TECH=/*TECH_START*/{"variety":0.28,"foulRate":0.38,"duel":0.65,"boxFoulScale":1}/*TECH_END*/;
   const defaults={formation:'4-3-3',width:1,depth:0,press:.55,direct:.5,risk:.5,aerial:.5,holdWidth:.5,trap:'auto'};
   const phaseNames=['attack','defend','regain','loss'];
   const unitFor=(form,n)=>n===1?'gk':n<=(form==='3-4-3'?4:5)?'def':n<=(form==='4-4-2'||form==='3-4-3'?9:form==='4-2-3-1'?10:8)?'mid':'att';
@@ -78,9 +78,9 @@ const TacticalLab = (() => {
   function predict(q,t){return [clamp(q.x+q.vx*t,.5,W-.5),clamp(q.y+q.vy*t,.5,H-.5)];}
   function arrival(p,x,y){const dx=x-p.x,dy=y-p.y,d=norm(dx,dy);if(d<.7)return 0;const speed=p.maxSpeed||8.5,accel=p.accel||4,rx=dx/d,ry=dy/d,v=clamp(p.vx*rx+p.vy*ry,0,speed),sprint=(speed*speed-v*v)/(2*accel);return .18+(d<=sprint?(Math.sqrt(v*v+2*accel*d)-v)/accel:(speed-v)/accel+(d-sprint)/speed);}
   function ballETA(d,v){const disc=v*v-3.2*d;return disc<0?Infinity:2*d/(v+Math.sqrt(disc));}
-  function passWindow(p,q,tx,ty,opponents){const dx=tx-p.x,dy=ty-p.y,d=norm(dx,dy),v=Math.sqrt(36+3.2*d),t=ballETA(d,v);let margin=3,near=3;
-    for(const o of opponents){const u=clamp(((o.x-p.x)*dx+(o.y-p.y)*dy)/(d*d||1),.12,1),x=p.x+u*dx,y=p.y+u*dy;const ot=arrival(o,x,y)-ballETA(d*u,v);margin=Math.min(margin,ot);near=Math.min(near,arrival(o,tx,ty)-Math.max(t,arrival(q,tx,ty)));}
-    const late=Math.max(0,arrival(q,tx,ty)-t);return {margin:Math.min(margin,near)-late,flight:t};}
+  function passWindow(p,q,tx,ty,opponents){const dx=tx-p.x,dy=ty-p.y,d=norm(dx,dy),v=Math.sqrt(36+3.2*d),t=ballETA(d,v);let margin=3,near=3;const receiverETA=arrival(q,tx,ty),receiveTime=Math.max(t,receiverETA);
+    for(const o of opponents){const u=clamp(((o.x-p.x)*dx+(o.y-p.y)*dy)/(d*d||1),.12,1),x=p.x+u*dx,y=p.y+u*dy;const ot=arrival(o,x,y)-ballETA(d*u,v);margin=Math.min(margin,ot);near=Math.min(near,arrival(o,tx,ty)-receiveTime);}
+    const late=Math.max(0,receiverETA-t);return {margin:Math.min(margin,near)-late,flight:t};}
   function logistic(x){return 1/(1+Math.exp(-x));}
   function supportOffset(m,p,x,y,owner,allies,opps,dir){let best=-Infinity,offset=[0,0];for(const [dx,dy] of [[0,0],[4,0],[-4,0],[0,5],[0,-5],[4,5],[4,-5]]){const tx=clamp(x+dir*dx,1,W-1),ty=clamp(y+dy,1,H-1),d=norm(tx-owner.x,ty-owner.y);if(d<5||d>42)continue;let separation=12;for(const a of allies)if(a.id!==p.id&&a.id!==owner.id)separation=Math.min(separation,norm(a.x-tx,a.y-ty));const window=passWindow(owner,p,tx,ty,opps);const value=logistic(window.margin*1.6)+.012*dir*(tx-owner.x)+.025*Math.min(10,separation)-.07*norm(dx,dy)-.022*norm(tx-p.x,ty-p.y);if(value>best){best=value;offset=[tx-x,ty-y];}}return offset;}
   function onwardValue(origin,exclude,allies,opps,dir){let best=0;for(const q of allies){if(q.id===exclude||q.id===origin.id)continue;const dx=(q.x-origin.x)*dir,d=norm(q.x-origin.x,q.y-origin.y);if(dx<3||d<4||d>26)continue;const risk=lane(null,origin,q.x,q.y,opps);const value=(1-risk)*clamp(dx/20,0,1);if(value>best)best=value;}return best;}
@@ -105,7 +105,7 @@ const TacticalLab = (() => {
     else if(variety>0&&dx>7&&best.d<32&&q.vx*dir>1&&m.random()<variety*(.25+.4*t.risk)){const nx=clamp(tx+dir*3,1,W-1);if(arrival(q,nx,ty)<ballETA(norm(nx-p.x,ty-p.y),Math.sqrt(36+3.2*norm(nx-p.x,ty-p.y)))+.65){kind='through';tx=nx;}}
     const d=norm(tx-p.x,ty-p.y),v=kind==='loft'||kind==='cross'?aerialKick(d,kind):{speed:Math.sqrt(36+3.2*d),lift:0};return {kind,tx,ty,...v};}
   function duelOutcome(m,p,q){const dx=q.x-p.x,dy=q.y-p.y,d=norm(dx,dy),front=d?Math.cos(angleDiff(Math.atan2(dy,dx),p.facing)):0,relative=norm(p.vx-q.vx,p.vy-q.vy),shield=clamp((1-front)/2,0,1)*p.strength,challenge=clamp(.65+.6*q.tackle-.45*shield+.05*relative,.35,1.5);
-    const foul=clamp(m.tech.foulRate*(.55+.6*shield+.09*relative+.4*(1-q.tackle)),0,.6),win=clamp((.55+.30*(q.tackle-p.control)+.20*(q.strength-p.strength)-.25*shield)*challenge,.12,.85);return {foul,win,shield};}
+    const inBox=progress(m,p)>W-16.5&&Math.abs(p.y-H/2)<20.16;const foul=clamp((inBox?m.tech.boxFoulScale:1)*m.tech.foulRate*(.55+.6*shield+.09*relative+.4*(1-q.tackle)),0,.6),win=clamp((.55+.30*(q.tackle-p.control)+.20*(q.strength-p.strength)-.25*shield)*challenge,.12,.85);return {foul,win,shield};}
   function awardFoul(m,p,q){m.stats[q.team].fouls++;event(m,'foul',q,{victim:p.num});const inside=Math.abs(p.y-H/2)<20.16&&progress(m,p)>W-16.5;if(inside){const dir=direction(m,p.team),x=dir===1?W-11:11;m.stats[p.team].penalties++;restart(m,p.team,x,H/2,'penalty');const taker=m.players[m.ball.owner];for(const z of m.players){if(z.id===taker.id)continue;if(z.team===q.team&&z.num===1){z.x=dir===1?W-.5:.5;z.y=H/2;}else if((z.x-x)*dir> -10){z.x=x-dir*12;z.y=clamp(z.y,2,H-2);}z.vx=z.vy=0;z.targetX=z.x;z.targetY=z.y;}taker.facing=dir===1?0:Math.PI;}else restart(m,p.team,p.x,p.y,'free kick');}
   function decide(m,p){const seen=observe(m,p),t=resolved(m,p),dir=direction(m,p.team),gx=dir===1?W:0,dist=norm(gx-p.x,H/2-p.y);
     if(m.restartType==='penalty'){m.stats[p.team].shots++;kick(m,p,gx+dir*1.5,H/2+(m.random()<.5?-1:1)*(2.2+m.random()),25,1.5,'shot','penalty');recordDecision(m,p,'shot',[]);return;}
